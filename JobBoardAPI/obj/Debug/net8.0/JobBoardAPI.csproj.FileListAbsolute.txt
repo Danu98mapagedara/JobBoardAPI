@@ -1,3 +1,10 @@
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.csproj.AssemblyReference.cache
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.AssemblyInfoInputs.cache
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.AssemblyInfo.cs
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.csproj.CoreCompileInputs.cache
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\appsettings.Development.json
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\appsettings.json
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\JobBoardAPI.exe
@@ -101,13 +108,6 @@ C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\ru\Microsoft.Co
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.csproj.AssemblyReference.cache
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.AssemblyInfoInputs.cache
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.AssemblyInfo.cs
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.csproj.CoreCompileInputs.cache
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.MvcApplicationPartsAssemblyInfo.cs
-C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\staticwebassets\msbuild.JobBoardAPI.Microsoft.AspNetCore.StaticWebAssets.props

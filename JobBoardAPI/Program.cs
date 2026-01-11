@@ -4,6 +4,7 @@ using Microsoft.IdentityModel.Tokens;
 using Pomelo.EntityFrameworkCore.MySql.Infrastructure;
 using JobBoardAPI.Data;
 using JobBoardAPI.Interfaces;
+using JobBoardAPI.Services;
 using Serilog;
 using System.Text;
 
@@ -118,8 +119,11 @@ builder.Services.AddControllers();
 // ============ DEPENDENCY INJECTION (SERVICES) ============
 
  builder.Services.AddScoped<IJobPostingService, JobPostingService>();
-// builder.Services.AddScoped<IApplicationService, ApplicationService>();
+ builder.Services.AddScoped<IApplicationService, ApplicationService>();
  builder.Services.AddScoped<IAuthService, AuthService>();
+    builder.Services.AddScoped<ICompanyService, CompanyService>();
+    builder.Services.AddScoped<ISavedJobService,SavedJobService>();
+    builder.Services.AddScoped<ICandidateProfileService, CandidateProfileService>();
 // builder.Services.AddScoped<IEmailService, EmailService>();
 
 // ============ BUILD ============
