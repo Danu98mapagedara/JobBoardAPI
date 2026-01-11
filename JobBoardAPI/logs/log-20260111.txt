@@ -1,0 +1,744 @@
+2026-01-11 11:25:16.424 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-11 11:25:18.075 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:18.862 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:20.949 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-11 11:25:21.252 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:21.271 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:23.278 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-11 11:25:37.725 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-11 11:25:38.485 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:38.490 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:38.781 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-11 11:25:38.823 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:38.839 +05:30 [DBG] Created DbConnection. (12ms).
+2026-01-11 11:25:38.863 +05:30 [DBG] Migrating using database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:38.874 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:38.877 +05:30 [DBG] Created DbConnection. (2ms).
+2026-01-11 11:25:38.885 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.361 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.467 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.474 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (2ms).
+2026-01-11 11:25:39.477 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:39.479 +05:30 [DBG] Created DbConnection. (1ms).
+2026-01-11 11:25:39.482 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.500 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.504 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.506 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (1ms).
+2026-01-11 11:25:39.550 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:39.552 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:25:39.601 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:39.603 +05:30 [DBG] Created DbConnection. (2ms).
+2026-01-11 11:25:39.607 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.628 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.641 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-11 11:25:39.658 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-11 11:25:39.668 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:25:39.678 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:25:39.685 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (17ms).
+2026-01-11 11:25:39.700 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `JobBoardDB`;
+2026-01-11 11:25:39.784 +05:30 [INF] Executed DbCommand (80ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `JobBoardDB`;
+2026-01-11 11:25:39.792 +05:30 [DBG] Committing transaction.
+2026-01-11 11:25:39.798 +05:30 [DBG] Committed transaction.
+2026-01-11 11:25:39.803 +05:30 [DBG] Disposing transaction.
+2026-01-11 11:25:39.806 +05:30 [DBG] Closing connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.811 +05:30 [DBG] Closed connection to database '' on server 'localhost' (5ms).
+2026-01-11 11:25:39.815 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.819 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (3ms).
+2026-01-11 11:25:39.822 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:39.824 +05:30 [DBG] Created DbConnection. (1ms).
+2026-01-11 11:25:39.827 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.847 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.854 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:25:39.861 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (6ms).
+2026-01-11 11:25:40.013 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:25:40.015 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:25:40.017 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (4ms).
+2026-01-11 11:25:40.021 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.054 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.057 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:25:40.243 +05:30 [INF] Executed DbCommand (183ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:25:40.247 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.253 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (5ms).
+2026-01-11 11:25:40.260 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:25:40.262 +05:30 [DBG] Created DbConnection. (2ms).
+2026-01-11 11:25:40.268 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:25:40.292 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:25:40.302 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:25:40.305 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (2ms).
+2026-01-11 11:25:40.316 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-11 11:25:40.318 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-01-11 11:25:40.321 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2026-01-11 11:25:40.327 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.338 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.345 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:25:40.445 +05:30 [INF] Executed DbCommand (101ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:25:40.449 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.451 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-11 11:25:40.457 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.462 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.464 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-11 11:25:40.466 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-01-11 11:25:40.473 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (8ms).
+2026-01-11 11:25:40.476 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:25:40.502 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:25:40.510 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.516 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 6ms reading results.
+2026-01-11 11:25:40.519 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.522 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-11 11:25:40.546 +05:30 [INF] Applying migration '20260111055523_InitialCreate'.
+2026-01-11 11:25:40.639 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.644 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.647 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-11 11:25:40.650 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-11 11:25:40.652 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:25:40.653 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (1ms).
+2026-01-11 11:25:40.657 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:25:40.660 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2026-01-11 11:25:40.672 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2026-01-11 11:25:40.677 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:25:40.680 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:25:40.682 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:25:40.685 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FirstName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `LastName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `UserType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    `IsActive` tinyint(1) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:25:40.693 +05:30 [ERR] Failed executing DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FirstName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `LastName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `UserType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    `IsActive` tinyint(1) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:25:40.701 +05:30 [DBG] Disposing transaction.
+2026-01-11 11:25:40.703 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.706 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (3ms).
+2026-01-11 11:25:40.712 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-11 11:25:40.715 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:25:40.718 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-11 11:31:15.824 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-11 11:31:15.871 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-01-11 11:31:15.875 +05:30 [DBG] Hosting starting
+2026-01-11 11:31:15.888 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-11 11:31:15.900 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-11 11:31:15.906 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-11 11:31:15.914 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-11 11:31:15.920 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-11 11:31:15.928 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-11 11:31:15.933 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:31:15.936 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-11 11:31:15.938 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:31:15.945 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-11 11:31:15.948 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-11 11:31:15.950 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-11 11:31:15.952 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-11 11:31:15.995 +05:30 [INF] Now listening on: http://localhost:5129
+2026-01-11 11:31:15.998 +05:30 [DBG] Loaded hosting startup assembly JobBoardAPI
+2026-01-11 11:31:16.000 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-11 11:31:16.002 +05:30 [INF] Hosting environment: Development
+2026-01-11 11:31:16.003 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI
+2026-01-11 11:31:16.004 +05:30 [DBG] Hosting started
+2026-01-11 11:32:14.029 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" accepted.
+2026-01-11 11:32:14.060 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" received FIN.
+2026-01-11 11:32:14.071 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" started.
+2026-01-11 11:32:14.072 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" accepted.
+2026-01-11 11:32:14.087 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" started.
+2026-01-11 11:32:14.170 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:14.409 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" disconnecting.
+2026-01-11 11:32:14.455 +05:30 [DBG] Connection id "0HNIGQRRP8BH5" stopped.
+2026-01-11 11:32:14.555 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-01-11 11:32:14.591 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-11 11:32:14.731 +05:30 [DBG] No candidates found for the request path '/'
+2026-01-11 11:32:14.738 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:15.151 +05:30 [DBG] The request path  does not match the path filter
+2026-01-11 11:32:15.392 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-11 11:32:17.039 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-11 11:32:17.135 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" completed keep alive response.
+2026-01-11 11:32:17.507 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 2967.4563ms
+2026-01-11 11:32:17.574 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-01-11 11:32:18.727 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" received FIN.
+2026-01-11 11:32:18.732 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:18.737 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" disconnecting.
+2026-01-11 11:32:18.749 +05:30 [DBG] Connection id "0HNIGQRRP8BH4" stopped.
+2026-01-11 11:32:48.276 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" accepted.
+2026-01-11 11:32:48.279 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" started.
+2026-01-11 11:32:48.279 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" accepted.
+2026-01-11 11:32:48.282 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:32:48.282 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" started.
+2026-01-11 11:32:48.287 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:32:48.295 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:48.469 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" completed keep alive response.
+2026-01-11 11:32:48.472 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 189.8653ms
+2026-01-11 11:32:48.570 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - null null
+2026-01-11 11:32:48.571 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" accepted.
+2026-01-11 11:32:48.572 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - null null
+2026-01-11 11:32:48.577 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-01-11 11:32:48.587 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:48.584 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-01-11 11:32:48.579 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" started.
+2026-01-11 11:32:48.591 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:48.593 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - null null
+2026-01-11 11:32:48.600 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-01-11 11:32:48.604 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:48.644 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-01-11 11:32:48.651 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-01-11 11:32:48.666 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" completed keep alive response.
+2026-01-11 11:32:48.665 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" completed keep alive response.
+2026-01-11 11:32:48.668 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 74.3901ms
+2026-01-11 11:32:48.671 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - 200 152034 text/css 99.9152ms
+2026-01-11 11:32:48.699 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-01-11 11:32:48.703 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" completed keep alive response.
+2026-01-11 11:32:48.706 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 133.1826ms
+2026-01-11 11:32:48.759 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" received FIN.
+2026-01-11 11:32:48.759 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" received FIN.
+2026-01-11 11:32:48.759 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" received FIN.
+2026-01-11 11:32:48.764 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:48.765 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" disconnecting.
+2026-01-11 11:32:48.767 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" disconnecting.
+2026-01-11 11:32:48.769 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" disconnecting.
+2026-01-11 11:32:48.770 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:48.777 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:48.786 +05:30 [DBG] Connection id "0HNIGQRRP8BH6" stopped.
+2026-01-11 11:32:48.787 +05:30 [DBG] Connection id "0HNIGQRRP8BH7" stopped.
+2026-01-11 11:32:48.787 +05:30 [DBG] Connection id "0HNIGQRRP8BH8" stopped.
+2026-01-11 11:32:49.098 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" accepted.
+2026-01-11 11:32:49.104 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" started.
+2026-01-11 11:32:49.117 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:32:49.129 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:32:49.133 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:49.137 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" accepted.
+2026-01-11 11:32:49.141 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" started.
+2026-01-11 11:32:49.151 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/favicon-32x32.png - null null
+2026-01-11 11:32:49.191 +05:30 [DBG] No candidates found for the request path '/swagger/favicon-32x32.png'
+2026-01-11 11:32:49.194 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:32:49.197 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-01-11 11:32:49.209 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" completed keep alive response.
+2026-01-11 11:32:49.215 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/favicon-32x32.png - 200 628 image/png 64.0158ms
+2026-01-11 11:32:49.249 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" completed keep alive response.
+2026-01-11 11:32:49.264 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 147.2309ms
+2026-01-11 11:32:58.761 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" received FIN.
+2026-01-11 11:32:58.761 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" received FIN.
+2026-01-11 11:32:58.765 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:58.766 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:32:58.769 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" disconnecting.
+2026-01-11 11:32:58.770 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" disconnecting.
+2026-01-11 11:32:58.772 +05:30 [DBG] Connection id "0HNIGQRRP8BHA" stopped.
+2026-01-11 11:32:58.774 +05:30 [DBG] Connection id "0HNIGQRRP8BH9" stopped.
+2026-01-11 11:45:02.646 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-11 11:45:03.383 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:03.388 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:03.711 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-11 11:45:03.785 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:03.788 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:04.848 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:45:04.857 +05:30 [DBG] Created DbConnection. (7ms).
+2026-01-11 11:45:04.874 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:45:05.257 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:45:05.262 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:45:05.263 +05:30 [DBG] Created DbConnection. (1ms).
+2026-01-11 11:45:05.309 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:45:05.317 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (3ms).
+2026-01-11 11:45:05.325 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-11 11:45:05.333 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (5ms).
+2026-01-11 11:45:05.335 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (12ms).
+2026-01-11 11:45:05.339 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.377 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.388 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:05.492 +05:30 [INF] Executed DbCommand (103ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:05.497 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.502 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (5ms).
+2026-01-11 11:45:05.518 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.524 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.527 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-11 11:45:05.529 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-01-11 11:45:05.531 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-01-11 11:45:05.535 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:45:05.546 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:45:05.552 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.555 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 4ms reading results.
+2026-01-11 11:45:05.558 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.561 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-11 11:45:05.584 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-11 11:45:05.587 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:05.590 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (3ms).
+2026-01-11 11:45:36.492 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-11 11:45:37.255 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:37.260 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:37.619 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-11 11:45:37.699 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:37.702 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:38.782 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-11 11:45:54.214 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-11 11:45:55.149 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:55.156 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-11 11:45:55.677 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-11 11:45:55.722 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:45:55.742 +05:30 [DBG] Created DbConnection. (13ms).
+2026-01-11 11:45:55.772 +05:30 [DBG] Migrating using database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:56.516 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:45:56.518 +05:30 [DBG] Created DbConnection. (2ms).
+2026-01-11 11:45:56.532 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.000 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.063 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.074 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (4ms).
+2026-01-11 11:45:57.086 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-11 11:45:57.094 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (6ms).
+2026-01-11 11:45:57.101 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (16ms).
+2026-01-11 11:45:57.104 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.139 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.150 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:57.264 +05:30 [INF] Executed DbCommand (111ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:57.271 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.278 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (6ms).
+2026-01-11 11:45:57.283 +05:30 [DBG] Creating DbConnection.
+2026-01-11 11:45:57.285 +05:30 [DBG] Created DbConnection. (1ms).
+2026-01-11 11:45:57.288 +05:30 [DBG] Opening connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.321 +05:30 [DBG] Opened connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.327 +05:30 [DBG] Disposing connection to database '' on server 'localhost'.
+2026-01-11 11:45:57.330 +05:30 [DBG] Disposed connection to database '' on server 'localhost' (2ms).
+2026-01-11 11:45:57.333 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-11 11:45:57.335 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-01-11 11:45:57.338 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2026-01-11 11:45:57.342 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.351 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.357 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:57.364 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='JobBoardDB' AND TABLE_NAME='__EFMigrationsHistory';
+2026-01-11 11:45:57.368 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.377 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (9ms).
+2026-01-11 11:45:57.418 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.424 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.427 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-11 11:45:57.429 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-01-11 11:45:57.431 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-01-11 11:45:57.434 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:45:57.444 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2026-01-11 11:45:57.452 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.460 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 9ms reading results.
+2026-01-11 11:45:57.464 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.469 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (5ms).
+2026-01-11 11:45:57.495 +05:30 [INF] Applying migration '20260111061538_InitialCreate'.
+2026-01-11 11:45:57.679 +05:30 [WRN] The default value ''Received'' is being ignored, because the database server version 8.0.0-mysql does not support constant default values for type 'longtext CHARACTER SET utf8mb4' and does not support default value expressions in general.
+2026-01-11 11:45:57.696 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.700 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:57.713 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-11 11:45:57.729 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-11 11:45:57.735 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:57.738 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:57.742 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (7ms).
+2026-01-11 11:45:57.746 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2026-01-11 11:45:57.843 +05:30 [INF] Executed DbCommand (97ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2026-01-11 11:45:57.847 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:57.849 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (1ms).
+2026-01-11 11:45:57.852 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (4ms).
+2026-01-11 11:45:57.855 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FirstName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `LastName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `UserType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime NOT NULL DEFAULT NOW(),
+    `IsActive` tinyint(1) NOT NULL DEFAULT TRUE,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:57.957 +05:30 [INF] Executed DbCommand (102ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FirstName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `LastName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `UserType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime NOT NULL DEFAULT NOW(),
+    `IsActive` tinyint(1) NOT NULL DEFAULT TRUE,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:57.962 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:57.964 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:57.969 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (7ms).
+2026-01-11 11:45:57.972 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `CandidateProfiles` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `UserId` int NOT NULL,
+    `ResumeUrl` longtext CHARACTER SET utf8mb4 NULL,
+    `Skills` longtext CHARACTER SET utf8mb4 NULL,
+    `Experience` longtext CHARACTER SET utf8mb4 NULL,
+    `Education` longtext CHARACTER SET utf8mb4 NULL,
+    `PhoneNumber` longtext CHARACTER SET utf8mb4 NULL,
+    `Bio` longtext CHARACTER SET utf8mb4 NULL,
+    `UpdatedAt` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_CandidateProfiles` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_CandidateProfiles_Users_UserId` FOREIGN KEY (`UserId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.061 +05:30 [INF] Executed DbCommand (90ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `CandidateProfiles` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `UserId` int NOT NULL,
+    `ResumeUrl` longtext CHARACTER SET utf8mb4 NULL,
+    `Skills` longtext CHARACTER SET utf8mb4 NULL,
+    `Experience` longtext CHARACTER SET utf8mb4 NULL,
+    `Education` longtext CHARACTER SET utf8mb4 NULL,
+    `PhoneNumber` longtext CHARACTER SET utf8mb4 NULL,
+    `Bio` longtext CHARACTER SET utf8mb4 NULL,
+    `UpdatedAt` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_CandidateProfiles` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_CandidateProfiles_Users_UserId` FOREIGN KEY (`UserId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.067 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.072 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.076 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (9ms).
+2026-01-11 11:45:58.079 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Companies` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `EmployerId` int NOT NULL,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NULL,
+    `Website` longtext CHARACTER SET utf8mb4 NULL,
+    `Location` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Logo` longtext CHARACTER SET utf8mb4 NULL,
+    `EmployeeCount` int NOT NULL,
+    `Industry` longtext CHARACTER SET utf8mb4 NULL,
+    `CreatedAt` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_Companies` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Companies_Users_EmployerId` FOREIGN KEY (`EmployerId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.130 +05:30 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Companies` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `EmployerId` int NOT NULL,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NULL,
+    `Website` longtext CHARACTER SET utf8mb4 NULL,
+    `Location` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Logo` longtext CHARACTER SET utf8mb4 NULL,
+    `EmployeeCount` int NOT NULL,
+    `Industry` longtext CHARACTER SET utf8mb4 NULL,
+    `CreatedAt` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_Companies` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Companies_Users_EmployerId` FOREIGN KEY (`EmployerId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.136 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.139 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:58.142 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.145 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `JobPostings` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `CompanyId` int NOT NULL,
+    `Title` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Requirements` longtext CHARACTER SET utf8mb4 NULL,
+    `Location` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `JobType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `SalaryRange` longtext CHARACTER SET utf8mb4 NULL,
+    `RequiredSkills` longtext CHARACTER SET utf8mb4 NULL,
+    `PostedDate` datetime NOT NULL DEFAULT NOW(),
+    `ClosingDate` datetime(6) NULL,
+    `IsActive` tinyint(1) NOT NULL DEFAULT TRUE,
+    `ViewCount` int NOT NULL DEFAULT 0,
+    CONSTRAINT `PK_JobPostings` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_JobPostings_Companies_CompanyId` FOREIGN KEY (`CompanyId`) REFERENCES `Companies` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.214 +05:30 [INF] Executed DbCommand (69ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `JobPostings` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `CompanyId` int NOT NULL,
+    `Title` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Requirements` longtext CHARACTER SET utf8mb4 NULL,
+    `Location` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `JobType` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `SalaryRange` longtext CHARACTER SET utf8mb4 NULL,
+    `RequiredSkills` longtext CHARACTER SET utf8mb4 NULL,
+    `PostedDate` datetime NOT NULL DEFAULT NOW(),
+    `ClosingDate` datetime(6) NULL,
+    `IsActive` tinyint(1) NOT NULL DEFAULT TRUE,
+    `ViewCount` int NOT NULL DEFAULT 0,
+    CONSTRAINT `PK_JobPostings` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_JobPostings_Companies_CompanyId` FOREIGN KEY (`CompanyId`) REFERENCES `Companies` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.220 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.223 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.226 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.229 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Applications` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `JobPostingId` int NOT NULL,
+    `CandidateId` int NOT NULL,
+    `Status` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CoverLetter` longtext CHARACTER SET utf8mb4 NULL,
+    `ApplicationDate` datetime NOT NULL DEFAULT NOW(),
+    `ReviewedDate` datetime(6) NULL,
+    CONSTRAINT `PK_Applications` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Applications_JobPostings_JobPostingId` FOREIGN KEY (`JobPostingId`) REFERENCES `JobPostings` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_Applications_Users_CandidateId` FOREIGN KEY (`CandidateId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.294 +05:30 [INF] Executed DbCommand (66ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Applications` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `JobPostingId` int NOT NULL,
+    `CandidateId` int NOT NULL,
+    `Status` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CoverLetter` longtext CHARACTER SET utf8mb4 NULL,
+    `ApplicationDate` datetime NOT NULL DEFAULT NOW(),
+    `ReviewedDate` datetime(6) NULL,
+    CONSTRAINT `PK_Applications` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Applications_JobPostings_JobPostingId` FOREIGN KEY (`JobPostingId`) REFERENCES `JobPostings` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_Applications_Users_CandidateId` FOREIGN KEY (`CandidateId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.299 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.302 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:58.306 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (6ms).
+2026-01-11 11:45:58.309 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `SavedJobs` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `CandidateId` int NOT NULL,
+    `JobPostingId` int NOT NULL,
+    `SavedDate` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_SavedJobs` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_SavedJobs_JobPostings_JobPostingId` FOREIGN KEY (`JobPostingId`) REFERENCES `JobPostings` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_SavedJobs_Users_CandidateId` FOREIGN KEY (`CandidateId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.381 +05:30 [INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `SavedJobs` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `CandidateId` int NOT NULL,
+    `JobPostingId` int NOT NULL,
+    `SavedDate` datetime NOT NULL DEFAULT NOW(),
+    CONSTRAINT `PK_SavedJobs` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_SavedJobs_JobPostings_JobPostingId` FOREIGN KEY (`JobPostingId`) REFERENCES `JobPostings` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_SavedJobs_Users_CandidateId` FOREIGN KEY (`CandidateId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2026-01-11 11:45:58.388 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.391 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.396 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (8ms).
+2026-01-11 11:45:58.400 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Application_Unique_Candidate_Job` ON `Applications` (`CandidateId`, `JobPostingId`);
+2026-01-11 11:45:58.465 +05:30 [INF] Executed DbCommand (65ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Application_Unique_Candidate_Job` ON `Applications` (`CandidateId`, `JobPostingId`);
+2026-01-11 11:45:58.470 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.473 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:58.476 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (6ms).
+2026-01-11 11:45:58.479 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_Applications_JobPostingId` ON `Applications` (`JobPostingId`);
+2026-01-11 11:45:58.533 +05:30 [INF] Executed DbCommand (55ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_Applications_JobPostingId` ON `Applications` (`JobPostingId`);
+2026-01-11 11:45:58.540 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.542 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.546 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.549 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_CandidateProfiles_UserId` ON `CandidateProfiles` (`UserId`);
+2026-01-11 11:45:58.596 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_CandidateProfiles_UserId` ON `CandidateProfiles` (`UserId`);
+2026-01-11 11:45:58.601 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.604 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:58.608 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (6ms).
+2026-01-11 11:45:58.611 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Companies_EmployerId` ON `Companies` (`EmployerId`);
+2026-01-11 11:45:58.661 +05:30 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Companies_EmployerId` ON `Companies` (`EmployerId`);
+2026-01-11 11:45:58.666 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.669 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.672 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.675 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_JobPostings_CompanyId` ON `JobPostings` (`CompanyId`);
+2026-01-11 11:45:58.731 +05:30 [INF] Executed DbCommand (57ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_JobPostings_CompanyId` ON `JobPostings` (`CompanyId`);
+2026-01-11 11:45:58.736 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.738 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (1ms).
+2026-01-11 11:45:58.741 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.745 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_SavedJob_Unique_Candidate_Job` ON `SavedJobs` (`CandidateId`, `JobPostingId`);
+2026-01-11 11:45:58.790 +05:30 [INF] Executed DbCommand (46ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_SavedJob_Unique_Candidate_Job` ON `SavedJobs` (`CandidateId`, `JobPostingId`);
+2026-01-11 11:45:58.796 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.798 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.800 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (4ms).
+2026-01-11 11:45:58.804 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_SavedJobs_JobPostingId` ON `SavedJobs` (`JobPostingId`);
+2026-01-11 11:45:58.841 +05:30 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_SavedJobs_JobPostingId` ON `SavedJobs` (`JobPostingId`);
+2026-01-11 11:45:58.846 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.849 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-01-11 11:45:58.851 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-11 11:45:58.854 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_Email` ON `Users` (`Email`);
+2026-01-11 11:45:58.916 +05:30 [INF] Executed DbCommand (61ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_Email` ON `Users` (`Email`);
+2026-01-11 11:45:58.922 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-11 11:45:58.924 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-01-11 11:45:58.928 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (6ms).
+2026-01-11 11:45:58.931 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260111061538_InitialCreate', '8.0.0');
+2026-01-11 11:45:58.944 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260111061538_InitialCreate', '8.0.0');
+2026-01-11 11:45:58.951 +05:30 [DBG] Committing transaction.
+2026-01-11 11:45:58.958 +05:30 [DBG] Committed transaction.
+2026-01-11 11:45:58.963 +05:30 [DBG] Disposing transaction.
+2026-01-11 11:45:58.966 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:58.970 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (4ms).
+2026-01-11 11:45:58.977 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-11 11:45:58.980 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-11 11:45:58.984 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (3ms).
+2026-01-11 11:50:05.724 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-11 11:50:05.898 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-01-11 11:50:05.908 +05:30 [DBG] Hosting starting
+2026-01-11 11:50:05.958 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-11 11:50:05.991 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-11 11:50:06.019 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-11 11:50:06.038 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-11 11:50:06.054 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-11 11:50:06.072 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-11 11:50:06.083 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:50:06.088 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-11 11:50:06.093 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:50:06.111 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-11 11:50:06.120 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-11 11:50:06.127 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-11 11:50:06.134 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-11 11:50:06.320 +05:30 [INF] Now listening on: http://localhost:5129
+2026-01-11 11:50:06.322 +05:30 [DBG] Loaded hosting startup assembly JobBoardAPI
+2026-01-11 11:50:06.325 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-11 11:50:06.327 +05:30 [INF] Hosting environment: Development
+2026-01-11 11:50:06.331 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardApi
+2026-01-11 11:50:06.343 +05:30 [DBG] Hosting started
+2026-01-11 11:50:14.942 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" accepted.
+2026-01-11 11:50:14.960 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" accepted.
+2026-01-11 11:50:14.966 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" started.
+2026-01-11 11:50:15.164 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" started.
+2026-01-11 11:50:15.651 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-01-11 11:50:15.698 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-11 11:50:15.755 +05:30 [DBG] No candidates found for the request path '/'
+2026-01-11 11:50:15.766 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:15.844 +05:30 [DBG] The request path  does not match the path filter
+2026-01-11 11:50:15.849 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-11 11:50:15.923 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-11 11:50:15.940 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" completed keep alive response.
+2026-01-11 11:50:15.946 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 300.3553ms
+2026-01-11 11:50:15.972 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-01-11 11:50:21.578 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" received FIN.
+2026-01-11 11:50:21.578 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" received FIN.
+2026-01-11 11:50:21.584 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:50:21.584 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:50:21.588 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" disconnecting.
+2026-01-11 11:50:21.591 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" disconnecting.
+2026-01-11 11:50:21.594 +05:30 [DBG] Connection id "0HNIGR5TTPMV6" stopped.
+2026-01-11 11:50:21.594 +05:30 [DBG] Connection id "0HNIGR5TTPMV5" stopped.
+2026-01-11 11:50:24.783 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" accepted.
+2026-01-11 11:50:24.785 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" started.
+2026-01-11 11:50:24.785 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" accepted.
+2026-01-11 11:50:24.790 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:50:24.790 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" started.
+2026-01-11 11:50:24.797 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:50:24.806 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:24.971 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:24.973 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 183.1875ms
+2026-01-11 11:50:25.499 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:50:25.513 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:50:25.522 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:25.612 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:25.614 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 115.326ms
+2026-01-11 11:50:29.019 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:50:29.024 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:50:29.027 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:29.029 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:29.031 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 11.8862ms
+2026-01-11 11:50:29.156 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:50:29.173 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:50:29.175 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:29.178 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:29.188 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.456ms
+2026-01-11 11:50:29.995 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:50:30.002 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:50:30.005 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:30.007 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:30.011 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 15.6239ms
+2026-01-11 11:50:30.112 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:50:30.120 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:50:30.122 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:30.127 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:30.137 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.8105ms
+2026-01-11 11:50:30.654 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:50:30.658 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:50:30.659 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:30.661 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:30.663 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 9.4328ms
+2026-01-11 11:50:30.769 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:50:30.774 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:50:30.775 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:30.782 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:30.784 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.6642ms
+2026-01-11 11:50:31.246 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:50:31.251 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:50:31.253 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:31.255 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:31.263 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 16.8189ms
+2026-01-11 11:50:31.368 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:50:31.373 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:50:31.376 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:50:31.381 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" completed keep alive response.
+2026-01-11 11:50:31.389 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.2482ms
+2026-01-11 11:50:31.586 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" received FIN.
+2026-01-11 11:50:31.586 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" received FIN.
+2026-01-11 11:50:31.588 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:50:31.590 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" disconnecting.
+2026-01-11 11:50:31.593 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" disconnecting.
+2026-01-11 11:50:31.595 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:50:31.598 +05:30 [DBG] Connection id "0HNIGR5TTPMV7" stopped.
+2026-01-11 11:50:31.609 +05:30 [DBG] Connection id "0HNIGR5TTPMV8" stopped.

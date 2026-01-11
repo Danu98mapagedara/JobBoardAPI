@@ -1,0 +1,176 @@
+2026-01-11 11:51:32.934 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-11 11:51:33.070 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-01-11 11:51:33.076 +05:30 [DBG] Hosting starting
+2026-01-11 11:51:33.106 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-11 11:51:33.121 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-11 11:51:33.128 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-11 11:51:33.136 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-11 11:51:33.144 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-11 11:51:33.158 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-11 11:51:33.165 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:51:33.171 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-11 11:51:33.176 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:51:33.187 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-11 11:51:33.192 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-11 11:51:33.195 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-11 11:51:33.200 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-11 11:51:33.313 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5129: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-01-11 11:55:45.165 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-11 11:55:45.301 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-01-11 11:55:45.306 +05:30 [DBG] Hosting starting
+2026-01-11 11:55:45.330 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-11 11:55:45.342 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-11 11:55:45.350 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-11 11:55:45.366 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-11 11:55:45.377 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-11 11:55:45.391 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-11 11:55:45.397 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:55:45.400 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-11 11:55:45.405 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 11:55:45.416 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-11 11:55:45.422 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-11 11:55:45.426 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-11 11:55:45.428 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-11 11:55:45.516 +05:30 [INF] Now listening on: http://localhost:5129
+2026-01-11 11:55:45.518 +05:30 [DBG] Loaded hosting startup assembly JobBoardAPI
+2026-01-11 11:55:45.519 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-11 11:55:45.521 +05:30 [INF] Hosting environment: Development
+2026-01-11 11:55:45.522 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardApi
+2026-01-11 11:55:45.524 +05:30 [DBG] Hosting started
+2026-01-11 11:56:05.281 +05:30 [DBG] Connection id "0HNIGR96ATF26" accepted.
+2026-01-11 11:56:05.287 +05:30 [DBG] Connection id "0HNIGR96ATF26" started.
+2026-01-11 11:56:05.289 +05:30 [DBG] Connection id "0HNIGR96ATF27" accepted.
+2026-01-11 11:56:05.294 +05:30 [DBG] Connection id "0HNIGR96ATF27" started.
+2026-01-11 11:56:05.401 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-01-11 11:56:05.411 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-11 11:56:05.433 +05:30 [DBG] No candidates found for the request path '/'
+2026-01-11 11:56:05.436 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:56:05.502 +05:30 [DBG] The request path  does not match the path filter
+2026-01-11 11:56:05.507 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-11 11:56:05.587 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-11 11:56:05.604 +05:30 [DBG] Connection id "0HNIGR96ATF26" completed keep alive response.
+2026-01-11 11:56:05.610 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 215.4846ms
+2026-01-11 11:56:05.677 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-01-11 11:56:10.172 +05:30 [DBG] Connection id "0HNIGR96ATF26" received FIN.
+2026-01-11 11:56:10.172 +05:30 [DBG] Connection id "0HNIGR96ATF27" received FIN.
+2026-01-11 11:56:10.178 +05:30 [DBG] Connection id "0HNIGR96ATF26" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:56:10.179 +05:30 [DBG] Connection id "0HNIGR96ATF27" disconnecting.
+2026-01-11 11:56:10.182 +05:30 [DBG] Connection id "0HNIGR96ATF26" disconnecting.
+2026-01-11 11:56:10.183 +05:30 [DBG] Connection id "0HNIGR96ATF27" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:56:10.185 +05:30 [DBG] Connection id "0HNIGR96ATF26" stopped.
+2026-01-11 11:56:10.199 +05:30 [DBG] Connection id "0HNIGR96ATF27" stopped.
+2026-01-11 11:56:12.346 +05:30 [DBG] Connection id "0HNIGR96ATF28" accepted.
+2026-01-11 11:56:12.348 +05:30 [DBG] Connection id "0HNIGR96ATF28" started.
+2026-01-11 11:56:12.348 +05:30 [DBG] Connection id "0HNIGR96ATF29" accepted.
+2026-01-11 11:56:12.351 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 11:56:12.351 +05:30 [DBG] Connection id "0HNIGR96ATF29" started.
+2026-01-11 11:56:12.356 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 11:56:12.360 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:56:12.457 +05:30 [DBG] Connection id "0HNIGR96ATF28" completed keep alive response.
+2026-01-11 11:56:12.460 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 108.844ms
+2026-01-11 11:56:12.708 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 11:56:12.714 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 11:56:12.716 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 11:56:12.775 +05:30 [DBG] Connection id "0HNIGR96ATF28" completed keep alive response.
+2026-01-11 11:56:12.781 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 72.11ms
+2026-01-11 11:56:20.183 +05:30 [DBG] Connection id "0HNIGR96ATF28" received FIN.
+2026-01-11 11:56:20.183 +05:30 [DBG] Connection id "0HNIGR96ATF29" received FIN.
+2026-01-11 11:56:20.184 +05:30 [DBG] Connection id "0HNIGR96ATF28" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:56:20.187 +05:30 [DBG] Connection id "0HNIGR96ATF29" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 11:56:20.190 +05:30 [DBG] Connection id "0HNIGR96ATF28" disconnecting.
+2026-01-11 11:56:20.192 +05:30 [DBG] Connection id "0HNIGR96ATF29" disconnecting.
+2026-01-11 11:56:20.193 +05:30 [DBG] Connection id "0HNIGR96ATF28" stopped.
+2026-01-11 11:56:20.193 +05:30 [DBG] Connection id "0HNIGR96ATF29" stopped.
+2026-01-11 12:00:34.804 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-11 12:00:34.908 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-01-11 12:00:34.913 +05:30 [DBG] Hosting starting
+2026-01-11 12:00:34.936 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-11 12:00:34.950 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-11 12:00:34.961 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-11 12:00:34.967 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-11 12:00:34.975 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-11 12:00:34.983 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-11 12:00:34.990 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 12:00:34.992 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-11 12:00:34.995 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-11 12:00:35.002 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-11 12:00:35.012 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-11 12:00:35.016 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-11 12:00:35.018 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-11 12:00:35.075 +05:30 [INF] Now listening on: http://localhost:5129
+2026-01-11 12:00:35.076 +05:30 [DBG] Loaded hosting startup assembly JobBoardAPI
+2026-01-11 12:00:35.078 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-11 12:00:35.080 +05:30 [INF] Hosting environment: Development
+2026-01-11 12:00:35.081 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardApi
+2026-01-11 12:00:35.083 +05:30 [DBG] Hosting started
+2026-01-11 12:00:42.963 +05:30 [DBG] Connection id "0HNIGRBP332A7" accepted.
+2026-01-11 12:00:42.967 +05:30 [DBG] Connection id "0HNIGRBP332A7" started.
+2026-01-11 12:00:42.968 +05:30 [DBG] Connection id "0HNIGRBP332A8" accepted.
+2026-01-11 12:00:42.999 +05:30 [DBG] Connection id "0HNIGRBP332A8" started.
+2026-01-11 12:00:43.004 +05:30 [DBG] Connection id "0HNIGRBP332A8" received FIN.
+2026-01-11 12:00:43.017 +05:30 [DBG] Connection id "0HNIGRBP332A8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 12:00:43.063 +05:30 [DBG] Connection id "0HNIGRBP332A8" disconnecting.
+2026-01-11 12:00:43.191 +05:30 [DBG] Connection id "0HNIGRBP332A8" stopped.
+2026-01-11 12:00:44.654 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-01-11 12:00:44.664 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-11 12:00:44.681 +05:30 [DBG] No candidates found for the request path '/'
+2026-01-11 12:00:44.690 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 12:00:44.725 +05:30 [DBG] The request path  does not match the path filter
+2026-01-11 12:00:44.728 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-11 12:00:44.820 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-11 12:00:44.865 +05:30 [DBG] Connection id "0HNIGRBP332A7" completed keep alive response.
+2026-01-11 12:00:44.872 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 324.0719ms
+2026-01-11 12:00:44.892 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-01-11 12:00:53.313 +05:30 [DBG] Connection id "0HNIGRBP332A7" received FIN.
+2026-01-11 12:00:53.315 +05:30 [DBG] Connection id "0HNIGRBP332A7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 12:00:53.316 +05:30 [DBG] Connection id "0HNIGRBP332A7" disconnecting.
+2026-01-11 12:00:53.319 +05:30 [DBG] Connection id "0HNIGRBP332A7" stopped.
+2026-01-11 12:00:57.941 +05:30 [DBG] Connection id "0HNIGRBP332A9" accepted.
+2026-01-11 12:00:57.943 +05:30 [DBG] Connection id "0HNIGRBP332A9" started.
+2026-01-11 12:00:57.943 +05:30 [DBG] Connection id "0HNIGRBP332AA" accepted.
+2026-01-11 12:00:57.946 +05:30 [DBG] Connection id "0HNIGRBP332AA" started.
+2026-01-11 12:00:57.946 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-11 12:00:57.952 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-11 12:00:57.957 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 12:00:58.102 +05:30 [DBG] Connection id "0HNIGRBP332A9" completed keep alive response.
+2026-01-11 12:00:58.104 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 158.1048ms
+2026-01-11 12:00:58.547 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-11 12:00:58.554 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-11 12:00:58.560 +05:30 [DBG] Request did not match any endpoints
+2026-01-11 12:00:58.625 +05:30 [DBG] Connection id "0HNIGRBP332A9" completed keep alive response.
+2026-01-11 12:00:58.630 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 82.2742ms
+2026-01-11 12:01:03.326 +05:30 [DBG] Connection id "0HNIGRBP332AA" received FIN.
+2026-01-11 12:01:03.326 +05:30 [DBG] Connection id "0HNIGRBP332A9" received FIN.
+2026-01-11 12:01:03.329 +05:30 [DBG] Connection id "0HNIGRBP332AA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 12:01:03.330 +05:30 [DBG] Connection id "0HNIGRBP332A9" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-11 12:01:03.333 +05:30 [DBG] Connection id "0HNIGRBP332AA" disconnecting.
+2026-01-11 12:01:03.335 +05:30 [DBG] Connection id "0HNIGRBP332A9" disconnecting.
+2026-01-11 12:01:03.337 +05:30 [DBG] Connection id "0HNIGRBP332AA" stopped.
+2026-01-11 12:01:03.338 +05:30 [DBG] Connection id "0HNIGRBP332A9" stopped.
+2026-01-11 12:01:16.701 +05:30 [WRN] As of ""2026-01-11T06:31:16.0277822+00:00"", the heartbeat has been running for ""00:00:01.2399234"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.
+2026-01-11 13:00:48.579 +05:30 [WRN] As of ""2026-01-11T07:30:44.8553258+00:00"", the heartbeat has been running for ""00:00:02.6898410"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.
