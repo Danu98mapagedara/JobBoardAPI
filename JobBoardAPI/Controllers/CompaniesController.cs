@@ -19,9 +19,9 @@ namespace JobBoardAPI.Controllers
             _logger = logger;
         }
 
-        /// <summary>
-        /// Get a specific company by ID
-        /// </summary>
+      
+        // Get a specific company by ID
+     
         [HttpGet("{id}")]
         public async Task<ActionResult<CompanyDTO>> GetById(int id)
         {
@@ -32,9 +32,6 @@ namespace JobBoardAPI.Controllers
             return Ok(company);
         }
 
-        /// <summary>
-        /// Get company profile for logged-in employer
-        /// </summary>
         [Authorize]
         [HttpGet("employer/my-company")]
         public async Task<ActionResult<CompanyDTO>> GetMyCompany()
@@ -50,9 +47,9 @@ namespace JobBoardAPI.Controllers
             return Ok(company);
         }
 
-        /// <summary>
-        /// Get all companies with pagination
-        /// </summary>
+    
+        // Get all companies with pagination
+       
         [HttpGet]
         public async Task<ActionResult<List<CompanyDTO>>> GetAll([FromQuery] int pageNumber = 1, [FromQuery] int pageSize = 10)
         {
@@ -60,9 +57,7 @@ namespace JobBoardAPI.Controllers
             return Ok(companies);
         }
 
-        /// <summary>
-        /// Search companies by name or industry
-        /// </summary>
+  
         [HttpPost("search")]
         public async Task<ActionResult<List<CompanyDTO>>> Search([FromBody] JobSearchDTO dto)
         {
@@ -75,9 +70,8 @@ namespace JobBoardAPI.Controllers
             return Ok(companies);
         }
 
-        /// <summary>
-        /// Create a company profile (Employer only)
-        /// </summary>
+        // Create a company profile (Employer only)
+     
         [Authorize]
         [HttpPost]
         public async Task<ActionResult<CompanyDTO>> Create([FromBody] CreateCompanyDTO dto)
@@ -97,9 +91,9 @@ namespace JobBoardAPI.Controllers
             }
         }
 
-        /// <summary>
-        /// Update company profile (Employer only)
-        /// </summary>
+ 
+        // Update company profile (Employer only)
+    
         [Authorize]
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] UpdateCompanyDTO dto)
@@ -111,9 +105,9 @@ namespace JobBoardAPI.Controllers
             return Ok(new { message = "Company updated successfully" });
         }
 
-        /// <summary>
-        /// Delete company profile (Employer only)
-        /// </summary>
+    
+    // Delete company profile (Employer only)
+    
         [Authorize]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)

@@ -27,7 +27,7 @@ namespace JobBoardAPI.Services
             try
             {
                 // Check if user already exists
-                var existingUser = _context.Users.FirstOrDefault(u => u.Email == dto.Email);
+                var existingUser =   _context.Users.FirstOrDefault(u => u.Email == dto.Email);
                 if (existingUser != null)
                 {
                     return new AuthResponseDTO
@@ -86,7 +86,7 @@ namespace JobBoardAPI.Services
             try
             {
                 // Find user by email
-                var user = _context.Users.FirstOrDefault(u => u.Email == dto.Email);
+                var user =  _context.Users.FirstOrDefault(u => u.Email == dto.Email);
                 if (user == null || !VerifyPassword(dto.Password, user.PasswordHash))
                 {
                     return new AuthResponseDTO

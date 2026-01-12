@@ -122,3 +122,4 @@ C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\refint\JobBoard
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.pdb
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.genruntimeconfig.cache
 C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\ref\JobBoardAPI.dll
+C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI\obj\Debug\net8.0\JobBoardAPI.sourcelink.json

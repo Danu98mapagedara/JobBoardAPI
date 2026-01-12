@@ -19,9 +19,7 @@ namespace JobBoardAPI.Controllers
             _logger = logger;
         }
 
-        /// <summary>
-        /// Get a specific candidate profile by ID
-        /// </summary>
+  
         [HttpGet("{id}")]
         public async Task<ActionResult<CandidateProfileDTO>> GetById(int id)
         {
@@ -32,9 +30,7 @@ namespace JobBoardAPI.Controllers
             return Ok(profile);
         }
 
-        /// <summary>
-        /// Get my profile (logged-in candidate)
-        /// </summary>
+   
         [Authorize]
         [HttpGet("my-profile")]
         public async Task<ActionResult<CandidateProfileDTO>> GetMyProfile()
@@ -50,9 +46,7 @@ namespace JobBoardAPI.Controllers
             return Ok(profile);
         }
 
-        /// <summary>
-        /// Create a candidate profile
-        /// </summary>
+   
         [Authorize]
         [HttpPost]
         public async Task<ActionResult<CandidateProfileDTO>> Create([FromBody] CreateCandidateProfileDTO dto)
@@ -72,9 +66,6 @@ namespace JobBoardAPI.Controllers
             }
         }
 
-        /// <summary>
-        /// Update candidate profile
-        /// </summary>
         [Authorize]
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] UpdateCandidateProfileDTO dto)
@@ -86,9 +77,6 @@ namespace JobBoardAPI.Controllers
             return Ok(new { message = "Profile updated successfully" });
         }
 
-        /// <summary>
-        /// Delete candidate profile
-        /// </summary>
         [Authorize]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)

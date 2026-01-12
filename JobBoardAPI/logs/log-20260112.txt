@@ -1,0 +1,21 @@
+2026-01-12 08:25:47.202 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-12 08:25:47.327 +05:30 [DBG] Hosting starting
+2026-01-12 08:25:47.342 +05:30 [INF] User profile is available. Using 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-12 08:25:47.353 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-5da374c0-b2e4-4641-8701-f8c6b0d1d70e.xml'.
+2026-01-12 08:25:47.358 +05:30 [DBG] Reading data from file 'C:\Users\Dhanushka Mapa\AppData\Local\ASP.NET\DataProtection-Keys\key-d97b1d70-04f7-4e69-ab24-607c034c2309.xml'.
+2026-01-12 08:25:47.367 +05:30 [DBG] Found key {5da374c0-b2e4-4641-8701-f8c6b0d1d70e}.
+2026-01-12 08:25:47.371 +05:30 [DBG] Found key {d97b1d70-04f7-4e69-ab24-607c034c2309}.
+2026-01-12 08:25:47.377 +05:30 [DBG] Considering key {d97b1d70-04f7-4e69-ab24-607c034c2309} with expiration date 2026-02-25 06:01:43Z as default key.
+2026-01-12 08:25:47.385 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-12 08:25:47.388 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-12 08:25:47.391 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-12 08:25:47.399 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-12 08:25:47.402 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-12 08:25:47.405 +05:30 [DBG] Using key {d97b1d70-04f7-4e69-ab24-607c034c2309} as the default key.
+2026-01-12 08:25:47.406 +05:30 [DBG] Key ring with default key {d97b1d70-04f7-4e69-ab24-607c034c2309} was loaded during application startup.
+2026-01-12 08:25:47.488 +05:30 [INF] Now listening on: http://localhost:5129
+2026-01-12 08:25:47.489 +05:30 [DBG] Loaded hosting startup assembly JobBoardAPI
+2026-01-12 08:25:47.491 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-12 08:25:47.492 +05:30 [INF] Hosting environment: Development
+2026-01-12 08:25:47.494 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI
+2026-01-12 08:25:47.498 +05:30 [DBG] Hosting started

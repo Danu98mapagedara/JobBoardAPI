@@ -17,11 +17,7 @@ namespace JobBoardAPI.Controllers
             _logger = logger;
         }
 
-        /// <summary>
-        /// Register a new user (Employer or Candidate)
-        /// </summary>
-        /// <param name="dto">User registration details</param>
-        /// <returns>Registration response with user info</returns>
+      
         [HttpPost("register")]
         public async Task<ActionResult<AuthResponseDTO>> Register([FromBody] UserRegisterDTO dto)
         {
@@ -40,11 +36,7 @@ namespace JobBoardAPI.Controllers
             return Ok(result);
         }
 
-        /// <summary>
-        /// Login with email and password
-        /// </summary>
-        /// <param name="dto">Login credentials (email, password)</param>
-        /// <returns>Login response with JWT token</returns>
+     
         [HttpPost("login")]
         public async Task<ActionResult<AuthResponseDTO>> Login([FromBody] UserLoginDTO dto)
         {

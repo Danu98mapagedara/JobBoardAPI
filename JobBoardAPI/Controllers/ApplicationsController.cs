@@ -19,9 +19,7 @@ namespace JobBoardAPI.Controllers
             _logger = logger;
         }
 
-        /// <summary>
-        /// Get a specific application by ID
-        /// </summary>
+      
         [Authorize]
         [HttpGet("{id}")]
         public async Task<ActionResult<ApplicationDTO>> GetById(int id)
@@ -33,9 +31,7 @@ namespace JobBoardAPI.Controllers
             return Ok(application);
         }
 
-        /// <summary>
-        /// Get all applications for a specific job
-        /// </summary>
+      
         [Authorize]
         [HttpGet("job/{jobPostingId}")]
         public async Task<ActionResult<List<ApplicationDTO>>> GetByJob(int jobPostingId)
@@ -44,9 +40,7 @@ namespace JobBoardAPI.Controllers
             return Ok(applications);
         }
 
-        /// <summary>
-        /// Get all applications by a candidate
-        /// </summary>
+      
         [Authorize]
         [HttpGet("candidate/{candidateId}")]
         public async Task<ActionResult<List<ApplicationDTO>>> GetByCandidate(int candidateId)
@@ -55,9 +49,7 @@ namespace JobBoardAPI.Controllers
             return Ok(applications);
         }
 
-        /// <summary>
-        /// Apply for a job (Candidate only)
-        /// </summary>
+    
         [Authorize]
         [HttpPost]
         public async Task<ActionResult<ApplicationDTO>> Apply([FromBody] CreateApplicationDTO dto)
@@ -78,9 +70,7 @@ namespace JobBoardAPI.Controllers
             }
         }
 
-        /// <summary>
-        /// Update application status (Employer only)
-        /// </summary>
+    
         [Authorize]
         [HttpPut("{id}/status")]
         public async Task<IActionResult> UpdateStatus(int id, [FromBody] UpdateApplicationStatusDTO dto)
@@ -92,9 +82,6 @@ namespace JobBoardAPI.Controllers
             return Ok(new { message = "Application status updated successfully" });
         }
 
-        /// <summary>
-        /// Delete an application
-        /// </summary>
         [Authorize]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
@@ -106,9 +93,7 @@ namespace JobBoardAPI.Controllers
             return Ok(new { message = "Application deleted successfully" });
         }
 
-        /// <summary>
-        /// Get application count for a job
-        /// </summary>
+   
         [Authorize]
         [HttpGet("job/{jobPostingId}/count")]
         public async Task<ActionResult<int>> GetApplicationCount(int jobPostingId)

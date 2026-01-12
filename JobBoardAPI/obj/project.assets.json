@@ -3764,11 +3764,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardApi\\JobBoardAPI.csproj",
+      "projectUniqueName": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardAPI\\JobBoardAPI.csproj",
       "projectName": "JobBoardAPI",
-      "projectPath": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardApi\\JobBoardAPI.csproj",
+      "projectPath": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardAPI\\JobBoardAPI.csproj",
       "packagesPath": "C:\\Users\\Dhanushka Mapa\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardApi\\obj\\",
+      "outputPath": "C:\\Users\\Dhanushka Mapa\\JobBoardAPI\\JobBoardAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Dhanushka Mapa\\AppData\\Roaming\\NuGet\\NuGet.Config",
