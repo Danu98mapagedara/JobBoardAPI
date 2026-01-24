@@ -1,0 +1,15 @@
+bin/
+obj/
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+node_modules/
+.env
+.env.local
+logs/

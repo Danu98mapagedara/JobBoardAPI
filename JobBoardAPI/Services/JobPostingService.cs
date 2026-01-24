@@ -147,7 +147,7 @@ namespace JobBoardAPI.Services
                 if (job == null)
                     return false;
 
-                job.IsActive = false; // Soft delete
+                job.IsActive = false; 
                 _context.JobPostings.Update(job);
                 await _context.SaveChangesAsync();
 

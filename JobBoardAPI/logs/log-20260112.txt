@@ -19,3 +19,752 @@
 2026-01-12 08:25:47.492 +05:30 [INF] Hosting environment: Development
 2026-01-12 08:25:47.494 +05:30 [INF] Content root path: C:\Users\Dhanushka Mapa\JobBoardAPI\JobBoardAPI
 2026-01-12 08:25:47.498 +05:30 [DBG] Hosting started
+2026-01-12 08:25:56.432 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" accepted.
+2026-01-12 08:25:56.434 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" started.
+2026-01-12 08:25:56.440 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" accepted.
+2026-01-12 08:25:56.443 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" started.
+2026-01-12 08:25:56.518 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-01-12 08:25:56.529 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-12 08:25:56.574 +05:30 [DBG] No candidates found for the request path '/'
+2026-01-12 08:25:56.577 +05:30 [DBG] Request did not match any endpoints
+2026-01-12 08:25:56.617 +05:30 [DBG] The request path  does not match the path filter
+2026-01-12 08:25:56.620 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-12 08:25:56.791 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-12 08:25:56.808 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" completed keep alive response.
+2026-01-12 08:25:56.812 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 296.7591ms
+2026-01-12 08:25:56.820 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-01-12 08:25:59.735 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" received FIN.
+2026-01-12 08:25:59.735 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" received FIN.
+2026-01-12 08:25:59.740 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:25:59.740 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:25:59.743 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" disconnecting.
+2026-01-12 08:25:59.746 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" disconnecting.
+2026-01-12 08:25:59.748 +05:30 [DBG] Connection id "0HNIHGODQ5EVJ" stopped.
+2026-01-12 08:25:59.750 +05:30 [DBG] Connection id "0HNIHGODQ5EVK" stopped.
+2026-01-12 08:26:03.630 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" accepted.
+2026-01-12 08:26:03.631 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" started.
+2026-01-12 08:26:03.632 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" accepted.
+2026-01-12 08:26:03.633 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-01-12 08:26:03.635 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" started.
+2026-01-12 08:26:03.639 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-12 08:26:03.643 +05:30 [DBG] Request did not match any endpoints
+2026-01-12 08:26:03.724 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" completed keep alive response.
+2026-01-12 08:26:03.726 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 200 null text/html;charset=utf-8 92.8333ms
+2026-01-12 08:26:03.902 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-01-12 08:26:03.905 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-12 08:26:03.907 +05:30 [DBG] Request did not match any endpoints
+2026-01-12 08:26:04.071 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" completed keep alive response.
+2026-01-12 08:26:04.072 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 170.6447ms
+2026-01-12 08:26:14.771 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" received FIN.
+2026-01-12 08:26:14.771 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" received FIN.
+2026-01-12 08:26:14.774 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:26:14.775 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:26:14.776 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" disconnecting.
+2026-01-12 08:26:14.778 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" disconnecting.
+2026-01-12 08:26:14.779 +05:30 [DBG] Connection id "0HNIHGODQ5EVL" stopped.
+2026-01-12 08:26:14.780 +05:30 [DBG] Connection id "0HNIHGODQ5EVM" stopped.
+2026-01-12 08:26:26.946 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" accepted.
+2026-01-12 08:26:26.947 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" started.
+2026-01-12 08:26:26.950 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/Auth/register - application/json 137
+2026-01-12 08:26:26.960 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/register'
+2026-01-12 08:26:26.967 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.AuthController.Register (JobBoardAPI)' with route pattern 'api/Auth/register' is valid for the request path '/api/Auth/register'
+2026-01-12 08:26:26.970 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.AuthController.Register (JobBoardAPI)'
+2026-01-12 08:26:26.973 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:26:26.976 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:26:26.978 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:26:26.982 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-12 08:26:26.985 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.AuthController.Register (JobBoardAPI)'
+2026-01-12 08:26:27.040 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[JobBoardAPI.DTOs.AuthResponseDTO]] Register(JobBoardAPI.DTOs.UserRegisterDTO) on controller JobBoardAPI.Controllers.AuthController (JobBoardAPI).
+2026-01-12 08:26:27.045 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:26:27.047 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:26:27.058 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:26:27.059 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:26:27.061 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:26:27.066 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:26:27.291 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-12 08:26:27.311 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:26:27.320 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO' ...
+2026-01-12 08:26:27.324 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO' using the name '' in request data ...
+2026-01-12 08:26:27.329 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-01-12 08:26:27.341 +05:30 [DBG] Connection id "0HNIHGODQ5EVN", Request id "0HNIHGODQ5EVN:00000001": started reading request body.
+2026-01-12 08:26:27.344 +05:30 [DBG] Connection id "0HNIHGODQ5EVN", Request id "0HNIHGODQ5EVN:00000001": done reading request body.
+2026-01-12 08:26:27.355 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'JobBoardAPI.DTOs.UserRegisterDTO'
+2026-01-12 08:26:27.357 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO'.
+2026-01-12 08:26:27.359 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO'.
+2026-01-12 08:26:27.362 +05:30 [DBG] Attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO' ...
+2026-01-12 08:26:27.376 +05:30 [DBG] Done attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserRegisterDTO'.
+2026-01-12 08:26:27.727 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'Application' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-12 08:26:27.729 +05:30 [DBG] The index {'CandidateId'} was not created on entity type 'SavedJob' as the properties are already covered by the index {'CandidateId', 'JobPostingId'}.
+2026-01-12 08:26:27.907 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-12 08:26:27.931 +05:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .FirstOrDefault(u => u.Email == __dto_Email_0)'
+2026-01-12 08:26:28.116 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<User>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: User.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: User.CreatedAt (DateTime) Required ValueGenerated.OnAdd, 1], [Property: User.Email (string) Required Index, 2], [Property: User.FirstName (string) Required, 3], [Property: User.IsActive (bool) Required Sentinel:True ValueGenerated.OnAdd, 4], [Property: User.LastName (string) Required, 5], [Property: User.PasswordHash (string) Required, 6], [Property: User.UserType (string) Required, 7] }
+        SELECT TOP(1) u.Id, u.CreatedAt, u.Email, u.FirstName, u.IsActive, u.LastName, u.PasswordHash, u.UserType
+        FROM Users AS u
+        WHERE u.Email == @__dto_Email_0), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, User>, 
+    JobBoardAPI.Data.JobBoardContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-01-12 08:26:28.148 +05:30 [DBG] Creating DbConnection.
+2026-01-12 08:26:28.157 +05:30 [DBG] Created DbConnection. (10ms).
+2026-01-12 08:26:28.172 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.507 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.510 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:26:28.514 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:26:28.528 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (18ms).
+2026-01-12 08:26:28.534 +05:30 [DBG] Executing DbCommand [Parameters=[@__dto_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FirstName`, `u`.`IsActive`, `u`.`LastName`, `u`.`PasswordHash`, `u`.`UserType`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__dto_Email_0
+LIMIT 1
+2026-01-12 08:26:28.636 +05:30 [INF] Executed DbCommand (99ms) [Parameters=[@__dto_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FirstName`, `u`.`IsActive`, `u`.`LastName`, `u`.`PasswordHash`, `u`.`UserType`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__dto_Email_0
+LIMIT 1
+2026-01-12 08:26:28.642 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.658 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 14ms reading results.
+2026-01-12 08:26:28.694 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.699 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (4ms).
+2026-01-12 08:26:28.756 +05:30 [DBG] 'JobBoardContext' generated a temporary value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:26:28.808 +05:30 [DBG] Context 'JobBoardContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:26:28.813 +05:30 [DBG] SaveChanges starting for 'JobBoardContext'.
+2026-01-12 08:26:28.820 +05:30 [DBG] DetectChanges starting for 'JobBoardContext'.
+2026-01-12 08:26:28.831 +05:30 [DBG] DetectChanges completed for 'JobBoardContext'.
+2026-01-12 08:26:28.897 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.917 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:28.921 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-12 08:26:28.935 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-12 08:26:28.943 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:26:28.945 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:26:28.949 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2026-01-12 08:26:28.951 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 255), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `FirstName`, `LastName`, `PasswordHash`, `UserType`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`, `IsActive`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:26:28.991 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 255), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `FirstName`, `LastName`, `PasswordHash`, `UserType`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`, `IsActive`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:26:29.007 +05:30 [DBG] The foreign key property 'User.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-01-12 08:26:29.014 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:29.018 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 23ms reading results.
+2026-01-12 08:26:29.026 +05:30 [DBG] Committing transaction.
+2026-01-12 08:26:29.044 +05:30 [DBG] Committed transaction.
+2026-01-12 08:26:29.047 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:29.049 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:26:29.055 +05:30 [DBG] Disposing transaction.
+2026-01-12 08:26:29.066 +05:30 [DBG] An entity of type 'User' tracked by 'JobBoardContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:26:29.072 +05:30 [DBG] SaveChanges completed for 'JobBoardContext' with 1 entities written to the database.
+2026-01-12 08:26:29.073 +05:30 [INF] User registered: employer@company.com
+2026-01-12 08:26:29.077 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:26:29.083 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-01-12 08:26:29.085 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:26:29.086 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-01-12 08:26:29.087 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-01-12 08:26:29.088 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-01-12 08:26:29.092 +05:30 [INF] Executing OkObjectResult, writing value of type 'JobBoardAPI.DTOs.AuthResponseDTO'.
+2026-01-12 08:26:29.109 +05:30 [INF] Executed action JobBoardAPI.Controllers.AuthController.Register (JobBoardAPI) in 2042.8064ms
+2026-01-12 08:26:29.112 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.AuthController.Register (JobBoardAPI)'
+2026-01-12 08:26:29.115 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" completed keep alive response.
+2026-01-12 08:26:29.120 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-12 08:26:29.124 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:26:29.127 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:26:29.129 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/Auth/register - 200 null application/json; charset=utf-8 2178.6885ms
+2026-01-12 08:26:34.784 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" received FIN.
+2026-01-12 08:26:34.788 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:26:34.789 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" disconnecting.
+2026-01-12 08:26:34.798 +05:30 [DBG] Connection id "0HNIHGODQ5EVN" stopped.
+2026-01-12 08:27:06.064 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" accepted.
+2026-01-12 08:27:06.066 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" started.
+2026-01-12 08:27:06.067 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/Auth/login - application/json 66
+2026-01-12 08:27:06.072 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/login'
+2026-01-12 08:27:06.074 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)' with route pattern 'api/Auth/login' is valid for the request path '/api/Auth/login'
+2026-01-12 08:27:06.078 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:06.081 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:27:06.085 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:27:06.087 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:27:06.090 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-12 08:27:06.093 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:06.100 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[JobBoardAPI.DTOs.AuthResponseDTO]] Login(JobBoardAPI.DTOs.UserLoginDTO) on controller JobBoardAPI.Controllers.AuthController (JobBoardAPI).
+2026-01-12 08:27:06.103 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:27:06.106 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:27:06.109 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:27:06.111 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:27:06.114 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:27:06.116 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:27:06.121 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:27:06.123 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' ...
+2026-01-12 08:27:06.124 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' using the name '' in request data ...
+2026-01-12 08:27:06.126 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-01-12 08:27:06.128 +05:30 [DBG] Connection id "0HNIHGODQ5EVO", Request id "0HNIHGODQ5EVO:00000001": started reading request body.
+2026-01-12 08:27:06.129 +05:30 [DBG] Connection id "0HNIHGODQ5EVO", Request id "0HNIHGODQ5EVO:00000001": done reading request body.
+2026-01-12 08:27:06.141 +05:30 [DBG] JSON input formatter threw an exception: The JSON object contains a trailing comma at the end which is not supported in this mode. Change the reader options. Path: $ | LineNumber: 3 | BytePositionInLine: 0.
+2026-01-12 08:27:06.143 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:06.145 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:06.148 +05:30 [DBG] Attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' ...
+2026-01-12 08:27:06.152 +05:30 [DBG] Done attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:06.155 +05:30 [DBG] The request has model state errors, returning an error response.
+2026-01-12 08:27:06.158 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2026-01-12 08:27:06.160 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:27:06.166 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]' and explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'. The content types in the accept header must be a subset of the explicitly set content types.
+2026-01-12 08:27:06.173 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:27:06.175 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2026-01-12 08:27:06.180 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2026-01-12 08:27:06.182 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-01-12 08:27:06.203 +05:30 [INF] Executed action JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI) in 86.6571ms
+2026-01-12 08:27:06.205 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:06.206 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" completed keep alive response.
+2026-01-12 08:27:06.209 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/Auth/login - 400 null application/problem+json; charset=utf-8 141.7335ms
+2026-01-12 08:27:14.824 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" received FIN.
+2026-01-12 08:27:14.826 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:27:14.828 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" disconnecting.
+2026-01-12 08:27:14.835 +05:30 [DBG] Connection id "0HNIHGODQ5EVO" stopped.
+2026-01-12 08:27:17.160 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" accepted.
+2026-01-12 08:27:17.162 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" started.
+2026-01-12 08:27:17.163 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/Auth/login - application/json 65
+2026-01-12 08:27:17.181 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/login'
+2026-01-12 08:27:17.185 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)' with route pattern 'api/Auth/login' is valid for the request path '/api/Auth/login'
+2026-01-12 08:27:17.188 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:17.191 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:27:17.193 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:27:17.195 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:27:17.198 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-12 08:27:17.200 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:17.203 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[JobBoardAPI.DTOs.AuthResponseDTO]] Login(JobBoardAPI.DTOs.UserLoginDTO) on controller JobBoardAPI.Controllers.AuthController (JobBoardAPI).
+2026-01-12 08:27:17.206 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:27:17.209 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:27:17.211 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:27:17.215 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:27:17.217 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:27:17.219 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:27:17.222 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.AuthController (JobBoardAPI)
+2026-01-12 08:27:17.223 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' ...
+2026-01-12 08:27:17.225 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' using the name '' in request data ...
+2026-01-12 08:27:17.228 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-01-12 08:27:17.229 +05:30 [DBG] Connection id "0HNIHGODQ5EVP", Request id "0HNIHGODQ5EVP:00000001": started reading request body.
+2026-01-12 08:27:17.230 +05:30 [DBG] Connection id "0HNIHGODQ5EVP", Request id "0HNIHGODQ5EVP:00000001": done reading request body.
+2026-01-12 08:27:17.232 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'JobBoardAPI.DTOs.UserLoginDTO'
+2026-01-12 08:27:17.233 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:17.234 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:17.236 +05:30 [DBG] Attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO' ...
+2026-01-12 08:27:17.241 +05:30 [DBG] Done attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.UserLoginDTO'.
+2026-01-12 08:27:17.259 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-12 08:27:17.265 +05:30 [DBG] Creating DbConnection.
+2026-01-12 08:27:17.266 +05:30 [DBG] Created DbConnection. (0ms).
+2026-01-12 08:27:17.268 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:27:17.272 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:27:17.273 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:27:17.274 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-01-12 08:27:17.277 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-01-12 08:27:17.279 +05:30 [DBG] Executing DbCommand [Parameters=[@__dto_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FirstName`, `u`.`IsActive`, `u`.`LastName`, `u`.`PasswordHash`, `u`.`UserType`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__dto_Email_0
+LIMIT 1
+2026-01-12 08:27:17.286 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@__dto_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FirstName`, `u`.`IsActive`, `u`.`LastName`, `u`.`PasswordHash`, `u`.`UserType`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__dto_Email_0
+LIMIT 1
+2026-01-12 08:27:17.295 +05:30 [DBG] Context 'JobBoardContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:27:17.297 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:27:17.298 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 7ms reading results.
+2026-01-12 08:27:17.300 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:27:17.302 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:27:17.364 +05:30 [INF] User logged in: employer@company.com
+2026-01-12 08:27:17.365 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:27:17.369 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-01-12 08:27:17.370 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:27:17.371 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-01-12 08:27:17.372 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-01-12 08:27:17.373 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-01-12 08:27:17.375 +05:30 [INF] Executing OkObjectResult, writing value of type 'JobBoardAPI.DTOs.AuthResponseDTO'.
+2026-01-12 08:27:17.377 +05:30 [INF] Executed action JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI) in 158.1642ms
+2026-01-12 08:27:17.378 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.AuthController.Login (JobBoardAPI)'
+2026-01-12 08:27:17.379 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" completed keep alive response.
+2026-01-12 08:27:17.380 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-12 08:27:17.381 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:27:17.384 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:27:17.385 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/Auth/login - 200 null application/json; charset=utf-8 222.2873ms
+2026-01-12 08:27:24.841 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" received FIN.
+2026-01-12 08:27:24.845 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:27:24.846 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" disconnecting.
+2026-01-12 08:27:24.847 +05:30 [DBG] Connection id "0HNIHGODQ5EVP" stopped.
+2026-01-12 08:34:01.268 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" accepted.
+2026-01-12 08:34:01.270 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" started.
+2026-01-12 08:34:01.287 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/Companies - application/json 173
+2026-01-12 08:34:01.296 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Companies'
+2026-01-12 08:34:01.299 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)' with route pattern 'api/Companies' is valid for the request path '/api/Companies'
+2026-01-12 08:34:01.303 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)'
+2026-01-12 08:34:01.305 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:34:01.306 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:34:01.307 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:34:01.308 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-01-12 08:34:01.313 +05:30 [DBG] Policy authentication schemes  did not succeed
+2026-01-12 08:34:01.320 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-12 08:34:01.325 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-12 08:34:01.327 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" completed keep alive response.
+2026-01-12 08:34:01.328 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/Companies - 401 0 null 41.0283ms
+2026-01-12 08:34:01.331 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ", Request id "0HNIHGODQ5EVQ:00000001": started reading request body.
+2026-01-12 08:34:01.334 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ", Request id "0HNIHGODQ5EVQ:00000001": done reading request body.
+2026-01-12 08:35:24.299 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/Companies - application/json 173
+2026-01-12 08:35:24.305 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Companies'
+2026-01-12 08:35:24.308 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)' with route pattern 'api/Companies' is valid for the request path '/api/Companies'
+2026-01-12 08:35:24.311 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)'
+2026-01-12 08:35:24.313 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:35:24.314 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:35:24.315 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:35:24.384 +05:30 [DBG] Successfully validated the token.
+2026-01-12 08:35:24.386 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-01-12 08:35:24.390 +05:30 [DBG] Authorization was successful.
+2026-01-12 08:35:24.393 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)'
+2026-01-12 08:35:24.398 +05:30 [INF] Route matched with {action = "Create", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[JobBoardAPI.DTOs.CompanyDTO]] Create(JobBoardAPI.DTOs.CreateCompanyDTO) on controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI).
+2026-01-12 08:35:24.399 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:35:24.401 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:35:24.402 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:35:24.404 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:35:24.407 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:35:24.408 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI)
+2026-01-12 08:35:24.412 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI)
+2026-01-12 08:35:24.413 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO' ...
+2026-01-12 08:35:24.415 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO' using the name '' in request data ...
+2026-01-12 08:35:24.416 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-01-12 08:35:24.418 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ", Request id "0HNIHGODQ5EVQ:00000002": started reading request body.
+2026-01-12 08:35:24.419 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ", Request id "0HNIHGODQ5EVQ:00000002": done reading request body.
+2026-01-12 08:35:24.424 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'JobBoardAPI.DTOs.CreateCompanyDTO'
+2026-01-12 08:35:24.425 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO'.
+2026-01-12 08:35:24.426 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO'.
+2026-01-12 08:35:24.428 +05:30 [DBG] Attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO' ...
+2026-01-12 08:35:24.433 +05:30 [DBG] Done attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.CreateCompanyDTO'.
+2026-01-12 08:35:24.485 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-12 08:35:24.492 +05:30 [DBG] Compiling query expression: 
+'DbSet<Company>()
+    .FirstOrDefault(c => c.EmployerId == __employerId_0)'
+2026-01-12 08:35:24.502 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Company>(
+    asyncEnumerable: new SingleQueryingEnumerable<Company>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Company.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Company.CreatedAt (DateTime) Required ValueGenerated.OnAdd, 1], [Property: Company.Description (string), 2], [Property: Company.EmployeeCount (int) Required, 3], [Property: Company.EmployerId (int) Required FK Index, 4], [Property: Company.Industry (string), 5], [Property: Company.Location (string) Required, 6], [Property: Company.Logo (string), 7], [Property: Company.Name (string) Required, 8], [Property: Company.Website (string), 9] }
+            SELECT TOP(1) c.Id, c.CreatedAt, c.Description, c.EmployeeCount, c.EmployerId, c.Industry, c.Location, c.Logo, c.Name, c.Website
+            FROM Companies AS c
+            WHERE c.EmployerId == @__employerId_0), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Company>, 
+        JobBoardAPI.Data.JobBoardContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-01-12 08:35:24.512 +05:30 [DBG] Creating DbConnection.
+2026-01-12 08:35:24.513 +05:30 [DBG] Created DbConnection. (1ms).
+2026-01-12 08:35:24.514 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.573 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.575 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:35:24.576 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-01-12 08:35:24.577 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:35:24.578 +05:30 [DBG] Executing DbCommand [Parameters=[@__employerId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+FROM `Companies` AS `c`
+WHERE `c`.`EmployerId` = @__employerId_0
+LIMIT 1
+2026-01-12 08:35:24.636 +05:30 [INF] Executed DbCommand (57ms) [Parameters=[@__employerId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+FROM `Companies` AS `c`
+WHERE `c`.`EmployerId` = @__employerId_0
+LIMIT 1
+2026-01-12 08:35:24.640 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.641 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 2ms reading results.
+2026-01-12 08:35:24.643 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.644 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:35:24.650 +05:30 [DBG] 'JobBoardContext' generated a temporary value for the property 'Company.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:35:24.678 +05:30 [DBG] Context 'JobBoardContext' started tracking 'Company' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:35:24.681 +05:30 [DBG] SaveChanges starting for 'JobBoardContext'.
+2026-01-12 08:35:24.682 +05:30 [DBG] DetectChanges starting for 'JobBoardContext'.
+2026-01-12 08:35:24.685 +05:30 [DBG] DetectChanges completed for 'JobBoardContext'.
+2026-01-12 08:35:24.690 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.693 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.695 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-12 08:35:24.699 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-12 08:35:24.701 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:35:24.701 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-01-12 08:35:24.703 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:35:24.704 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Companies` (`CreatedAt`, `Description`, `EmployeeCount`, `EmployerId`, `Industry`, `Location`, `Logo`, `Name`, `Website`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT `Id`
+FROM `Companies`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:35:24.718 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Companies` (`CreatedAt`, `Description`, `EmployeeCount`, `EmployerId`, `Industry`, `Location`, `Logo`, `Name`, `Website`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+SELECT `Id`
+FROM `Companies`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:35:24.723 +05:30 [DBG] The foreign key property 'Company.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-01-12 08:35:24.725 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.726 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 4ms reading results.
+2026-01-12 08:35:24.727 +05:30 [DBG] Committing transaction.
+2026-01-12 08:35:24.733 +05:30 [DBG] Committed transaction.
+2026-01-12 08:35:24.734 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.735 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:35:24.736 +05:30 [DBG] Disposing transaction.
+2026-01-12 08:35:24.738 +05:30 [DBG] An entity of type 'Company' tracked by 'JobBoardContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:35:24.740 +05:30 [DBG] SaveChanges completed for 'JobBoardContext' with 1 entities written to the database.
+2026-01-12 08:35:24.742 +05:30 [INF] Company created: WSO2 by employer 1
+2026-01-12 08:35:24.749 +05:30 [DBG] Compiling query expression: 
+'DbSet<Company>()
+    .Include(c => c.JobPostings)
+    .FirstOrDefault(c => c.Id == __id_0)'
+2026-01-12 08:35:24.779 +05:30 [DBG] Including navigation: 'Company.JobPostings'.
+2026-01-12 08:35:24.908 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Company>(
+    asyncEnumerable: new SingleQueryingEnumerable<Company>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Client Projections:
+                0 -> Dictionary<IProperty, int> { [Property: Company.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Company.CreatedAt (DateTime) Required ValueGenerated.OnAdd, 1], [Property: Company.Description (string), 2], [Property: Company.EmployeeCount (int) Required, 3], [Property: Company.EmployerId (int) Required FK Index, 4], [Property: Company.Industry (string), 5], [Property: Company.Location (string) Required, 6], [Property: Company.Logo (string), 7], [Property: Company.Name (string) Required, 8], [Property: Company.Website (string), 9] }
+                1 -> 0
+                2 -> Dictionary<IProperty, int> { [Property: JobPosting.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 10], [Property: JobPosting.ClosingDate (DateTime?), 11], [Property: JobPosting.CompanyId (int) Required FK Index, 12], [Property: JobPosting.Description (string) Required, 13], [Property: JobPosting.IsActive (bool) Required Sentinel:True ValueGenerated.OnAdd, 14], [Property: JobPosting.JobType (string) Required, 15], [Property: JobPosting.Location (string) Required, 16], [Property: JobPosting.PostedDate (DateTime) Required ValueGenerated.OnAdd, 17], [Property: JobPosting.RequiredSkills (string[]) Element type: string Required, 18], [Property: JobPosting.Requirements (string), 19], [Property: JobPosting.SalaryRange (string), 20], [Property: JobPosting.Title (string) Required, 21], [Property: JobPosting.ViewCount (int) Required ValueGenerated.OnAdd, 22] }
+                3 -> 10
+            SELECT t.Id, t.CreatedAt, t.Description, t.EmployeeCount, t.EmployerId, t.Industry, t.Location, t.Logo, t.Name, t.Website, j.Id, j.ClosingDate, j.CompanyId, j.Description, j.IsActive, j.JobType, j.Location, j.PostedDate, j.RequiredSkills, j.Requirements, j.SalaryRange, j.Title, j.ViewCount
+            FROM 
+            (
+                SELECT TOP(1) c.Id, c.CreatedAt, c.Description, c.EmployeeCount, c.EmployerId, c.Industry, c.Location, c.Logo, c.Name, c.Website
+                FROM Companies AS c
+                WHERE c.Id == @__id_0
+            ) AS t
+            LEFT JOIN JobPostings AS j ON t.Id == j.CompanyId
+            ORDER BY t.Id ASC), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Company>, 
+        JobBoardAPI.Data.JobBoardContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-01-12 08:35:24.911 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.913 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.914 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:35:24.914 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-01-12 08:35:24.916 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (1ms).
+2026-01-12 08:35:24.917 +05:30 [DBG] Executing DbCommand [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `t`.`Id`, `t`.`CreatedAt`, `t`.`Description`, `t`.`EmployeeCount`, `t`.`EmployerId`, `t`.`Industry`, `t`.`Location`, `t`.`Logo`, `t`.`Name`, `t`.`Website`, `j`.`Id`, `j`.`ClosingDate`, `j`.`CompanyId`, `j`.`Description`, `j`.`IsActive`, `j`.`JobType`, `j`.`Location`, `j`.`PostedDate`, `j`.`RequiredSkills`, `j`.`Requirements`, `j`.`SalaryRange`, `j`.`Title`, `j`.`ViewCount`
+FROM (
+    SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+    FROM `Companies` AS `c`
+    WHERE `c`.`Id` = @__id_0
+    LIMIT 1
+) AS `t`
+LEFT JOIN `JobPostings` AS `j` ON `t`.`Id` = `j`.`CompanyId`
+ORDER BY `t`.`Id`
+2026-01-12 08:35:24.940 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `t`.`Id`, `t`.`CreatedAt`, `t`.`Description`, `t`.`EmployeeCount`, `t`.`EmployerId`, `t`.`Industry`, `t`.`Location`, `t`.`Logo`, `t`.`Name`, `t`.`Website`, `j`.`Id`, `j`.`ClosingDate`, `j`.`CompanyId`, `j`.`Description`, `j`.`IsActive`, `j`.`JobType`, `j`.`Location`, `j`.`PostedDate`, `j`.`RequiredSkills`, `j`.`Requirements`, `j`.`SalaryRange`, `j`.`Title`, `j`.`ViewCount`
+FROM (
+    SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+    FROM `Companies` AS `c`
+    WHERE `c`.`Id` = @__id_0
+    LIMIT 1
+) AS `t`
+LEFT JOIN `JobPostings` AS `j` ON `t`.`Id` = `j`.`CompanyId`
+ORDER BY `t`.`Id`
+2026-01-12 08:35:24.946 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.948 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 5ms reading results.
+2026-01-12 08:35:24.949 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:24.951 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:35:24.955 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:35:24.957 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-01-12 08:35:24.958 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:35:24.960 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-01-12 08:35:24.962 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-01-12 08:35:24.964 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-01-12 08:35:24.965 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'JobBoardAPI.DTOs.CompanyDTO'.
+2026-01-12 08:35:24.986 +05:30 [DBG] Found the endpoints ["JobBoardAPI.Controllers.CompaniesController.GetById (JobBoardAPI)"] for address (id=[1],action=[GetById],controller=[Companies])
+2026-01-12 08:35:24.993 +05:30 [DBG] Successfully processed template api/Companies/{id} for JobBoardAPI.Controllers.CompaniesController.GetById (JobBoardAPI) resulting in /api/Companies/1 and 
+2026-01-12 08:35:25.004 +05:30 [DBG] Link generation succeeded for endpoints ["JobBoardAPI.Controllers.CompaniesController.GetById (JobBoardAPI)"] with result /api/Companies/1
+2026-01-12 08:35:25.011 +05:30 [INF] Executed action JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI) in 602.4737ms
+2026-01-12 08:35:25.012 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.CompaniesController.Create (JobBoardAPI)'
+2026-01-12 08:35:25.014 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" completed keep alive response.
+2026-01-12 08:35:25.016 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-12 08:35:25.018 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:35:25.020 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:35:25.022 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/Companies - 201 null application/json; charset=utf-8 723.1099ms
+2026-01-12 08:35:25.483 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" received FIN.
+2026-01-12 08:35:25.485 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:35:25.487 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" disconnecting.
+2026-01-12 08:35:25.488 +05:30 [DBG] Connection id "0HNIHGODQ5EVQ" stopped.
+2026-01-12 08:37:04.530 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" accepted.
+2026-01-12 08:37:04.531 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" started.
+2026-01-12 08:37:04.533 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/JobPostings?companyId=1 - application/json 276
+2026-01-12 08:37:04.536 +05:30 [DBG] 1 candidate(s) found for the request path '/api/JobPostings'
+2026-01-12 08:37:04.538 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.JobPostingsController.Create (JobBoardAPI)' with route pattern 'api/JobPostings' is valid for the request path '/api/JobPostings'
+2026-01-12 08:37:04.541 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.JobPostingsController.Create (JobBoardAPI)'
+2026-01-12 08:37:04.542 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:37:04.543 +05:30 [DBG] The request has an origin header: 'http://localhost:5129'.
+2026-01-12 08:37:04.544 +05:30 [INF] CORS policy execution successful.
+2026-01-12 08:37:04.545 +05:30 [DBG] Successfully validated the token.
+2026-01-12 08:37:04.546 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-01-12 08:37:04.552 +05:30 [DBG] Authorization was successful.
+2026-01-12 08:37:04.553 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.JobPostingsController.Create (JobBoardAPI)'
+2026-01-12 08:37:04.562 +05:30 [INF] Route matched with {action = "Create", controller = "JobPostings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[JobBoardAPI.DTOs.JobPostingDTO]] Create(JobBoardAPI.DTOs.CreateJobPostingDTO, Int32) on controller JobBoardAPI.Controllers.JobPostingsController (JobBoardAPI).
+2026-01-12 08:37:04.566 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:37:04.568 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:37:04.570 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:37:04.572 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:37:04.575 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:37:04.577 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.JobPostingsController (JobBoardAPI)
+2026-01-12 08:37:04.579 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.JobPostingsController (JobBoardAPI)
+2026-01-12 08:37:04.589 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO' ...
+2026-01-12 08:37:04.591 +05:30 [DBG] Attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO' using the name '' in request data ...
+2026-01-12 08:37:04.593 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-01-12 08:37:04.599 +05:30 [DBG] Connection id "0HNIHGODQ5EVR", Request id "0HNIHGODQ5EVR:00000001": started reading request body.
+2026-01-12 08:37:04.603 +05:30 [DBG] Connection id "0HNIHGODQ5EVR", Request id "0HNIHGODQ5EVR:00000001": done reading request body.
+2026-01-12 08:37:04.609 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'JobBoardAPI.DTOs.CreateJobPostingDTO'
+2026-01-12 08:37:04.610 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO'.
+2026-01-12 08:37:04.611 +05:30 [DBG] Done attempting to bind parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO'.
+2026-01-12 08:37:04.612 +05:30 [DBG] Attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO' ...
+2026-01-12 08:37:04.622 +05:30 [DBG] Done attempting to validate the bound parameter 'dto' of type 'JobBoardAPI.DTOs.CreateJobPostingDTO'.
+2026-01-12 08:37:04.623 +05:30 [DBG] Attempting to bind parameter 'companyId' of type 'System.Int32' ...
+2026-01-12 08:37:04.626 +05:30 [DBG] Attempting to bind parameter 'companyId' of type 'System.Int32' using the name 'companyId' in request data ...
+2026-01-12 08:37:04.630 +05:30 [DBG] Done attempting to bind parameter 'companyId' of type 'System.Int32'.
+2026-01-12 08:37:04.632 +05:30 [DBG] Done attempting to bind parameter 'companyId' of type 'System.Int32'.
+2026-01-12 08:37:04.636 +05:30 [DBG] Attempting to validate the bound parameter 'companyId' of type 'System.Int32' ...
+2026-01-12 08:37:04.638 +05:30 [DBG] Done attempting to validate the bound parameter 'companyId' of type 'System.Int32'.
+2026-01-12 08:37:04.643 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-12 08:37:04.663 +05:30 [DBG] Compiling query expression: 
+'DbSet<Company>()
+    .FirstOrDefault(e => EF.Property<int>(e, "Id") == __p_0)'
+2026-01-12 08:37:04.672 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Company>(
+    asyncEnumerable: new SingleQueryingEnumerable<Company>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Company.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Company.CreatedAt (DateTime) Required ValueGenerated.OnAdd, 1], [Property: Company.Description (string), 2], [Property: Company.EmployeeCount (int) Required, 3], [Property: Company.EmployerId (int) Required FK Index, 4], [Property: Company.Industry (string), 5], [Property: Company.Location (string) Required, 6], [Property: Company.Logo (string), 7], [Property: Company.Name (string) Required, 8], [Property: Company.Website (string), 9] }
+            SELECT TOP(1) c.Id, c.CreatedAt, c.Description, c.EmployeeCount, c.EmployerId, c.Industry, c.Location, c.Logo, c.Name, c.Website
+            FROM Companies AS c
+            WHERE c.Id == @__p_0), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Company>, 
+        JobBoardAPI.Data.JobBoardContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-01-12 08:37:04.675 +05:30 [DBG] Creating DbConnection.
+2026-01-12 08:37:04.675 +05:30 [DBG] Created DbConnection. (0ms).
+2026-01-12 08:37:04.676 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.678 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.680 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:37:04.682 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:37:04.685 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-01-12 08:37:04.686 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+FROM `Companies` AS `c`
+WHERE `c`.`Id` = @__p_0
+LIMIT 1
+2026-01-12 08:37:04.690 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+FROM `Companies` AS `c`
+WHERE `c`.`Id` = @__p_0
+LIMIT 1
+2026-01-12 08:37:04.692 +05:30 [DBG] Context 'JobBoardContext' started tracking 'Company' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:04.694 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.695 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 2ms reading results.
+2026-01-12 08:37:04.696 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.699 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:37:04.705 +05:30 [DBG] 'JobBoardContext' generated a temporary value for the property 'JobPosting.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:04.742 +05:30 [DBG] The navigation 'JobPosting.Company' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:04.746 +05:30 [DBG] Context 'JobBoardContext' started tracking 'JobPosting' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:04.750 +05:30 [DBG] SaveChanges starting for 'JobBoardContext'.
+2026-01-12 08:37:04.752 +05:30 [DBG] DetectChanges starting for 'JobBoardContext'.
+2026-01-12 08:37:04.759 +05:30 [DBG] DetectChanges completed for 'JobBoardContext'.
+2026-01-12 08:37:04.761 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.763 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.766 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-01-12 08:37:04.769 +05:30 [DBG] Began transaction with isolation level 'Unspecified'.
+2026-01-12 08:37:04.770 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:37:04.771 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-01-12 08:37:04.774 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-01-12 08:37:04.776 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `JobPostings` (`ClosingDate`, `CompanyId`, `Description`, `JobType`, `Location`, `PostedDate`, `RequiredSkills`, `Requirements`, `SalaryRange`, `Title`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+SELECT `Id`, `IsActive`, `ViewCount`
+FROM `JobPostings`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:37:04.788 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `JobPostings` (`ClosingDate`, `CompanyId`, `Description`, `JobType`, `Location`, `PostedDate`, `RequiredSkills`, `Requirements`, `SalaryRange`, `Title`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+SELECT `Id`, `IsActive`, `ViewCount`
+FROM `JobPostings`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-01-12 08:37:04.791 +05:30 [DBG] The foreign key property 'JobPosting.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-01-12 08:37:04.793 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.795 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 3ms reading results.
+2026-01-12 08:37:04.798 +05:30 [DBG] Committing transaction.
+2026-01-12 08:37:04.804 +05:30 [DBG] Committed transaction.
+2026-01-12 08:37:04.805 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.807 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:37:04.808 +05:30 [DBG] Disposing transaction.
+2026-01-12 08:37:04.811 +05:30 [DBG] An entity of type 'JobPosting' tracked by 'JobBoardContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:04.812 +05:30 [DBG] SaveChanges completed for 'JobBoardContext' with 1 entities written to the database.
+2026-01-12 08:37:04.815 +05:30 [INF] Job created: Software Engineer by company 1
+2026-01-12 08:37:04.819 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:37:04.823 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-01-12 08:37:04.824 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:37:04.825 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-01-12 08:37:04.826 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-01-12 08:37:04.827 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-01-12 08:37:04.829 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'JobBoardAPI.DTOs.JobPostingDTO'.
+2026-01-12 08:37:04.832 +05:30 [DBG] Found the endpoints ["JobBoardAPI.Controllers.JobPostingsController.GetById (JobBoardAPI)"] for address (id=[1],action=[GetById],controller=[JobPostings])
+2026-01-12 08:37:04.835 +05:30 [DBG] Successfully processed template api/JobPostings/{id} for JobBoardAPI.Controllers.JobPostingsController.GetById (JobBoardAPI) resulting in /api/JobPostings/1 and 
+2026-01-12 08:37:04.837 +05:30 [DBG] Link generation succeeded for endpoints ["JobBoardAPI.Controllers.JobPostingsController.GetById (JobBoardAPI)"] with result /api/JobPostings/1
+2026-01-12 08:37:04.842 +05:30 [INF] Executed action JobBoardAPI.Controllers.JobPostingsController.Create (JobBoardAPI) in 264.8227ms
+2026-01-12 08:37:04.844 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.JobPostingsController.Create (JobBoardAPI)'
+2026-01-12 08:37:04.845 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" completed keep alive response.
+2026-01-12 08:37:04.846 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-12 08:37:04.847 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:04.849 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:37:04.851 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/JobPostings?companyId=1 - 201 null application/json; charset=utf-8 318.414ms
+2026-01-12 08:37:05.630 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" received FIN.
+2026-01-12 08:37:05.632 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:37:05.635 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" disconnecting.
+2026-01-12 08:37:05.636 +05:30 [DBG] Connection id "0HNIHGODQ5EVR" stopped.
+2026-01-12 08:37:43.455 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" accepted.
+2026-01-12 08:37:43.456 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" started.
+2026-01-12 08:37:43.457 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/Companies?pageNumber=1&pageSize=10 - null null
+2026-01-12 08:37:43.473 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Companies'
+2026-01-12 08:37:43.484 +05:30 [DBG] Endpoint 'JobBoardAPI.Controllers.CompaniesController.GetAll (JobBoardAPI)' with route pattern 'api/Companies' is valid for the request path '/api/Companies'
+2026-01-12 08:37:43.486 +05:30 [DBG] Request matched endpoint 'JobBoardAPI.Controllers.CompaniesController.GetAll (JobBoardAPI)'
+2026-01-12 08:37:43.488 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-01-12 08:37:43.489 +05:30 [DBG] Successfully validated the token.
+2026-01-12 08:37:43.490 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-01-12 08:37:43.492 +05:30 [INF] Executing endpoint 'JobBoardAPI.Controllers.CompaniesController.GetAll (JobBoardAPI)'
+2026-01-12 08:37:43.499 +05:30 [INF] Route matched with {action = "GetAll", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[JobBoardAPI.DTOs.CompanyDTO]]] GetAll(Int32, Int32) on controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI).
+2026-01-12 08:37:43.502 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-01-12 08:37:43.504 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-01-12 08:37:43.505 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-01-12 08:37:43.507 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-01-12 08:37:43.508 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-01-12 08:37:43.511 +05:30 [DBG] Executing controller factory for controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI)
+2026-01-12 08:37:43.514 +05:30 [DBG] Executed controller factory for controller JobBoardAPI.Controllers.CompaniesController (JobBoardAPI)
+2026-01-12 08:37:43.515 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' ...
+2026-01-12 08:37:43.517 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' using the name 'pageNumber' in request data ...
+2026-01-12 08:37:43.518 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2026-01-12 08:37:43.520 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2026-01-12 08:37:43.522 +05:30 [DBG] Attempting to validate the bound parameter 'pageNumber' of type 'System.Int32' ...
+2026-01-12 08:37:43.523 +05:30 [DBG] Done attempting to validate the bound parameter 'pageNumber' of type 'System.Int32'.
+2026-01-12 08:37:43.524 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' ...
+2026-01-12 08:37:43.526 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' using the name 'pageSize' in request data ...
+2026-01-12 08:37:43.528 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2026-01-12 08:37:43.529 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2026-01-12 08:37:43.530 +05:30 [DBG] Attempting to validate the bound parameter 'pageSize' of type 'System.Int32' ...
+2026-01-12 08:37:43.531 +05:30 [DBG] Done attempting to validate the bound parameter 'pageSize' of type 'System.Int32'.
+2026-01-12 08:37:43.536 +05:30 [DBG] Entity Framework Core 8.0.0 initialized 'JobBoardContext' using provider 'Pomelo.EntityFrameworkCore.MySql:8.0.0' with options: ServerVersion=8.0.0-mysql 
+2026-01-12 08:37:43.545 +05:30 [DBG] Compiling query expression: 
+'DbSet<Company>()
+    .Include(c => c.JobPostings)
+    .OrderByDescending(c => c.CreatedAt)
+    .Skip(__p_0)
+    .Take(__p_1)'
+2026-01-12 08:37:43.548 +05:30 [DBG] Including navigation: 'Company.JobPostings'.
+2026-01-12 08:37:43.557 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<Company>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Client Projections:
+            0 -> Dictionary<IProperty, int> { [Property: Company.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Company.CreatedAt (DateTime) Required ValueGenerated.OnAdd, 1], [Property: Company.Description (string), 2], [Property: Company.EmployeeCount (int) Required, 3], [Property: Company.EmployerId (int) Required FK Index, 4], [Property: Company.Industry (string), 5], [Property: Company.Location (string) Required, 6], [Property: Company.Logo (string), 7], [Property: Company.Name (string) Required, 8], [Property: Company.Website (string), 9] }
+            1 -> 0
+            2 -> Dictionary<IProperty, int> { [Property: JobPosting.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 10], [Property: JobPosting.ClosingDate (DateTime?), 11], [Property: JobPosting.CompanyId (int) Required FK Index, 12], [Property: JobPosting.Description (string) Required, 13], [Property: JobPosting.IsActive (bool) Required Sentinel:True ValueGenerated.OnAdd, 14], [Property: JobPosting.JobType (string) Required, 15], [Property: JobPosting.Location (string) Required, 16], [Property: JobPosting.PostedDate (DateTime) Required ValueGenerated.OnAdd, 17], [Property: JobPosting.RequiredSkills (string[]) Element type: string Required, 18], [Property: JobPosting.Requirements (string), 19], [Property: JobPosting.SalaryRange (string), 20], [Property: JobPosting.Title (string) Required, 21], [Property: JobPosting.ViewCount (int) Required ValueGenerated.OnAdd, 22] }
+            3 -> 10
+        SELECT t.Id, t.CreatedAt, t.Description, t.EmployeeCount, t.EmployerId, t.Industry, t.Location, t.Logo, t.Name, t.Website, j.Id, j.ClosingDate, j.CompanyId, j.Description, j.IsActive, j.JobType, j.Location, j.PostedDate, j.RequiredSkills, j.Requirements, j.SalaryRange, j.Title, j.ViewCount
+        FROM 
+        (
+            SELECT c.Id, c.CreatedAt, c.Description, c.EmployeeCount, c.EmployerId, c.Industry, c.Location, c.Logo, c.Name, c.Website
+            FROM Companies AS c
+            ORDER BY c.CreatedAt DESC
+            OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+        ) AS t
+        LEFT JOIN JobPostings AS j ON t.Id == j.CompanyId
+        ORDER BY t.CreatedAt DESC, t.Id ASC), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Company>, 
+    JobBoardAPI.Data.JobBoardContext, 
+    False, 
+    False, 
+    True
+)'
+2026-01-12 08:37:43.562 +05:30 [DBG] Creating DbConnection.
+2026-01-12 08:37:43.564 +05:30 [DBG] Created DbConnection. (2ms).
+2026-01-12 08:37:43.566 +05:30 [DBG] Opening connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:43.569 +05:30 [DBG] Opened connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:43.570 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-12 08:37:43.571 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-01-12 08:37:43.573 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-01-12 08:37:43.574 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `t`.`Id`, `t`.`CreatedAt`, `t`.`Description`, `t`.`EmployeeCount`, `t`.`EmployerId`, `t`.`Industry`, `t`.`Location`, `t`.`Logo`, `t`.`Name`, `t`.`Website`, `j`.`Id`, `j`.`ClosingDate`, `j`.`CompanyId`, `j`.`Description`, `j`.`IsActive`, `j`.`JobType`, `j`.`Location`, `j`.`PostedDate`, `j`.`RequiredSkills`, `j`.`Requirements`, `j`.`SalaryRange`, `j`.`Title`, `j`.`ViewCount`
+FROM (
+    SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+    FROM `Companies` AS `c`
+    ORDER BY `c`.`CreatedAt` DESC
+    LIMIT @__p_1 OFFSET @__p_0
+) AS `t`
+LEFT JOIN `JobPostings` AS `j` ON `t`.`Id` = `j`.`CompanyId`
+ORDER BY `t`.`CreatedAt` DESC, `t`.`Id`
+2026-01-12 08:37:43.591 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `t`.`Id`, `t`.`CreatedAt`, `t`.`Description`, `t`.`EmployeeCount`, `t`.`EmployerId`, `t`.`Industry`, `t`.`Location`, `t`.`Logo`, `t`.`Name`, `t`.`Website`, `j`.`Id`, `j`.`ClosingDate`, `j`.`CompanyId`, `j`.`Description`, `j`.`IsActive`, `j`.`JobType`, `j`.`Location`, `j`.`PostedDate`, `j`.`RequiredSkills`, `j`.`Requirements`, `j`.`SalaryRange`, `j`.`Title`, `j`.`ViewCount`
+FROM (
+    SELECT `c`.`Id`, `c`.`CreatedAt`, `c`.`Description`, `c`.`EmployeeCount`, `c`.`EmployerId`, `c`.`Industry`, `c`.`Location`, `c`.`Logo`, `c`.`Name`, `c`.`Website`
+    FROM `Companies` AS `c`
+    ORDER BY `c`.`CreatedAt` DESC
+    LIMIT @__p_1 OFFSET @__p_0
+) AS `t`
+LEFT JOIN `JobPostings` AS `j` ON `t`.`Id` = `j`.`CompanyId`
+ORDER BY `t`.`CreatedAt` DESC, `t`.`Id`
+2026-01-12 08:37:43.598 +05:30 [DBG] Context 'JobBoardContext' started tracking 'Company' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:43.602 +05:30 [DBG] Context 'JobBoardContext' started tracking 'JobPosting' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-01-12 08:37:43.604 +05:30 [DBG] Closing data reader to 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:43.605 +05:30 [DBG] A data reader for 'JobBoardDB' on server 'localhost' is being disposed after spending 8ms reading results.
+2026-01-12 08:37:43.608 +05:30 [DBG] Closing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:43.610 +05:30 [DBG] Closed connection to database 'JobBoardDB' on server 'localhost' (2ms).
+2026-01-12 08:37:43.614 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-01-12 08:37:43.617 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-01-12 08:37:43.618 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-01-12 08:37:43.620 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-01-12 08:37:43.621 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-01-12 08:37:43.622 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-01-12 08:37:43.623 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[JobBoardAPI.DTOs.CompanyDTO, JobBoardAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-12 08:37:43.628 +05:30 [INF] Executed action JobBoardAPI.Controllers.CompaniesController.GetAll (JobBoardAPI) in 117.3026ms
+2026-01-12 08:37:43.630 +05:30 [INF] Executed endpoint 'JobBoardAPI.Controllers.CompaniesController.GetAll (JobBoardAPI)'
+2026-01-12 08:37:43.632 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" completed keep alive response.
+2026-01-12 08:37:43.633 +05:30 [DBG] 'JobBoardContext' disposed.
+2026-01-12 08:37:43.634 +05:30 [DBG] Disposing connection to database 'JobBoardDB' on server 'localhost'.
+2026-01-12 08:37:43.635 +05:30 [DBG] Disposed connection to database 'JobBoardDB' on server 'localhost' (1ms).
+2026-01-12 08:37:43.637 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/Companies?pageNumber=1&pageSize=10 - 200 null application/json; charset=utf-8 180.2873ms
+2026-01-12 08:37:45.664 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" received FIN.
+2026-01-12 08:37:45.667 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" disconnecting.
+2026-01-12 08:37:45.669 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-01-12 08:37:45.672 +05:30 [DBG] Connection id "0HNIHGODQ5EVS" stopped.
+2026-01-12 10:41:08.411 +05:30 [WRN] As of ""2026-01-12T05:11:06.5381012+00:00"", the heartbeat has been running for ""00:00:02.8141951"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.
+2026-01-12 10:51:10.472 +05:30 [WRN] As of ""2026-01-12T05:21:09.5472675+00:00"", the heartbeat has been running for ""00:00:03.2503519"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.

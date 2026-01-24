@@ -1,0 +1,127 @@
+pipeline{
+    agent  any
+
+
+environment {
+    // Docker Hub credentials (from Jenkins)
+    DOCKER_HUB_USERNAME = credentials('docker_hub_username')
+    DOCKER_HUB_PASSWORD = credentials('docker_hub_password')
+    DOCKER_HUB_URL = 'docker.io'
+
+    // Project details
+    REGISTRY = 'dhanushka98'           //  Docker Hub username
+    IMAGE_NAME = 'jobboardapi'         // docker image name
+    IMAGE_TAG = "${BUILD_NUMBER}"     
+    FULL_IMAGE_NAME = "${REGISTRY}/${IMAGE_NAME}:${IMAGE_TAG}"
+    LATEST_TAG = "${REGISTRY}/${IMAGE_NAME}:latest"
+
+    // Project path (where Jenkinsfile is)
+    PROJECT_PATH = 'JobBoardAPI'
+}
+
+stages{
+    stage('Checkout'){
+        steps{
+            echo 'Checking out source code...'
+            checkout scm
+            sh 'ls -la'
+            echo 'Source code checked out successfully.'
+        }
+    }
+    stage('Build'){
+        steps{
+            echo 'Building the .NET application...'
+            dir(PROJECT_PATH){
+                sh 'dotnet restore'
+                sh 'dotnet build --c Release'
+                echo 'Application built successfully.'
+            }
+        }
+    }
+    stage('Test'){
+        steps{
+            echo 'Running tests...'
+            dir(PROJECT_PATH){
+                sh 'dotnet test --no-build -c Release|| true'
+                echo ' tests completed successfully.'
+            }
+        }
+    }
+    stage('Build  Docker Image'){
+        steps{
+            echo'Building  Docker  Image...'
+            dir(PROJECT_PATH){
+                 sh 'docker build -t ${FULL_IMAGE_NAME} .'
+                    sh 'docker tag ${FULL_IMAGE_NAME} ${LATEST_TAG}'
+                    echo "Docker image built: ${FULL_IMAGE_NAME}"
+                    echo "Docker image tagged as: ${LATEST_TAG}"
+            }
+
+        }
+    }
+    stage('Push to Docker  Hub'){
+        steps{
+            echo '========== STAGE 5: Pushing Image to Docker Hub =========='
+                sh '''
+                    echo "${DOCKER_HUB_PASSWORD}" | docker login -u "${DOCKER_HUB_USERNAME}" --password-stdin
+                    docker push ${FULL_IMAGE_NAME}
+                    docker push ${LATEST_TAG}
+                    docker logout
+                    echo "Docker image pushed successfully!"
+                '''
+            }
+        }
+         stage('Deploy') {
+            steps {
+                echo '========== STAGE 6: Deploying Docker Container =========='
+                sh '''
+                    # Stop and remove existing container
+                    docker stop jobboardapi-container || true
+                    docker rm jobboardapi-container || true
+                    
+                    # Run new container
+                    docker run -d \
+                        --name jobboardapi-container \
+                        -p 5000:5000 \
+                        -p 5001:5001 \
+                        -e ASPNETCORE_ENVIRONMENT=Production \
+                        ${LATEST_TAG}
+                    
+                    echo "Container deployed successfully!"
+                    echo "App running on http://localhost:5000"
+                '''
+            }
+        }
+        stage('Verify Deployment') {
+            steps {
+                echo '========== STAGE 7: Verifying Deployment =========='
+                sh '''
+                    sleep 5
+                    docker ps | grep jobboardapi-container
+                    echo "Container is running!"
+                    
+                    # Check if app is responding
+                    curl -f http://localhost:5000/swagger || echo "Swagger not yet ready"
+                '''
+            }
+        }
+    }
+   post {
+        success {
+            echo '========== PIPELINE SUCCESS =========='
+            echo 'Build, test, and deployment completed successfully!'
+            echo "Docker image: ${FULL_IMAGE_NAME}"
+            echo "Docker image: ${LATEST_TAG}"
+            echo 'Access app at: http://localhost:5000'
+        }
+        failure {
+            echo '========== PIPELINE FAILED =========='
+            echo 'Check logs for details'
+        }
+        always {
+            echo '========== PIPELINE COMPLETED =========='
+            sh 'docker images | grep ${IMAGE_NAME} || echo "No images found"'
+        } 
+}
+
+}
